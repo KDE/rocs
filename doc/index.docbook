@@ -63,10 +63,10 @@ The most important parts are <xref linkend="introduction-nutshell"/> and <xref l
 <para>&rocs; is a Graph Theory Tool for everybody interested in designing and studying graph algorithms. In particular, those are</para>
 <itemizedlist>
     <listitem><para>lecturers, who want to demonstrate algorithms to their students,</para></listitem>
-    <listitem><para>students and researchers, who want to see how their algorithm perform, and</para></listitem>
+    <listitem><para>students and researchers, who want to see how their algorithm performs, and</para></listitem>
     <listitem><para>everybody who is interested in data structures and algorithms.</para></listitem>
 </itemizedlist>
-<para>For all them, &rocs; provides an easy to use graphical editor for creating graphs, a powerful scripting engine to execute algorithms, and several helper tools for simulations, experiments, and graph exports.
+<para>For all of them, &rocs; provides an easy to use graphical editor for creating graphs, a powerful scripting engine to execute algorithms, and several helper tools for simulations, experiments, and graph exports.
 The typical way of using &rocs; is to create a graph, either by hand (&ie;, dragging nodes and edges to the whiteboard), or by using one of the graph generators.
 Graph algorithms then can be implemented and executed on the created graph and all changes, which the algorithm performs, are visible immediately in the graph editor.
 </para>
@@ -101,7 +101,7 @@ Everything belonging to a graph document is accessible by the script engine via 
 <sect2>
 <title>Edge Types</title>
 <para>
-In some scenarios, graphs consist of different types of edges (&eg;, an undirected graph plus the tree edges computed by a breadh-first-search algorithm) that shall be handled and displayed differently.
+In some scenarios, graphs consist of different types of edges (&eg;, an undirected graph plus the tree edges computed by a breadth-first-search algorithm) that shall be handled and displayed differently.
 For this, besides a default edge type, you can define arbitrary other edge types.
 Each edge type has its individual visual representation, dynamic properties, and can be set to be either undirected or directed.
 The scripting interface provides convenience methods to specifically access only edges of specific types.
@@ -129,7 +129,7 @@ button to open the property dialog.
 </para>
 <para>
 You can also use the scripting engine to access registered properties and change their values.
-In the following example we assume that the property <quote>weight</quote> is registered for the default edge type.
+In the following example we assume that the property <quote>weight</quote> is registered for the default node type.
 <programlisting>
 var nodes = Document.nodes()
 for (var i = 0; i &lt; nodes.length; ++i){
@@ -250,12 +250,12 @@ The user interface is divided into several logical parts as presented at the scr
   <varlistentry>
     <term>Graph Editor</term>
     <listitem><para>
-    The editor provides a whiteboard at that nodes and edges can be placed.
+    The editor provides a whiteboard at which nodes and edges can be placed.
     Double-clicking at any of its elements opens a corresponding property menu.
     You can use the tools from the <emphasis>Side Bar Tabs</emphasis> to create and modify graphs.</para>
     <para>Available tools:</para>
       <itemizedlist>
-        <listitem><para>Top left in the box, your found the following action icons. Clicking at an action means that your mouse pointer applies this action at the graph editor whiteboard:</para>
+        <listitem><para>Top left in the box, you find the following action icons. Clicking at an action means that your mouse pointer applies this action at the graph editor whiteboard:</para>
           <itemizedlist>
             <listitem><para><inlinemediaobject><imageobject><imagedata fileref="sc-actions-rocsselect.png" format="PNG"/></imageobject></inlinemediaobject><guiicon>Select and Move</guiicon>: To select elements, either click at unused space at the whiteboard, keep the mouse pressed and draw a rectangle that contains some data elements and/or edges to select these elements or otherwise directly click at an unselected element to select this element. If you click at a selected element or a set of selected elements, respectively, by keeping the mouse pressed and moving around you can move these elements. Moving selected elements is also possible with the arrow keys.</para></listitem>
 
