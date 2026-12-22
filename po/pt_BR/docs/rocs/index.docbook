@@ -114,7 +114,7 @@
 ></listitem>
     <listitem
 ><para
->os alunos e pesquisadores, que queiram ver como funcionam os seus algoritmos e</para
+>os estudantes e pesquisadores, que desejam ver como seu algoritmo se comporta, e</para
 ></listitem>
     <listitem
 ><para
@@ -165,7 +165,7 @@
 <title
 >Tipos de borda</title>
 <para
->Em alguns cenários, os grafos consistem em diversos tipos de arestas (&eg;, um grafo não-direcional mais as arestas da árvore calculadas por um algoritmo de pesquisa primeiro-em-largura) que deverá ser tratado e apresentado de forma diferente. Para isso, além de um tipo de aresta padrão, você poderá definir outros tipos de arestas arbitrários. Cada tipo de aresta tem a sua própria representação visual, propriedades dinâmicas e pode ser definido como direcionado ou não-direcionado. A interface de criação de scripts oferece métodos de conveniência para acessar de forma específica apenas as arestas de determinados tipos. </para>
+>Em alguns cenários, os grafos consistem em diversos tipos de arestas (&eg;, um grafo não direcionado combinado com as arestas de uma árvore geradas por um algoritmo de busca em largura) que deverá ser tratado e apresentado de forma diferente. Para isso, além de um tipo de aresta padrão, você poderá definir outros tipos de arestas arbitrários. Cada tipo de aresta tem a sua própria representação visual, propriedades dinâmicas e pode ser definido como direcionado ou não-direcionado. A interface de criação de scripts oferece métodos de conveniência para acessar de forma específica apenas as arestas de determinados tipos. </para>
 </sect2>
 
 <sect2>
@@ -191,7 +191,7 @@
 <para
 >Você também pode usar o mecanismo de criação de scripts para acessar as propriedades registradas e alterar os seus valores. No exemplo a seguir, assume-se que a propriedade <quote
 >peso</quote
-> está registrada para o tipo de aresta padrão. <programlisting
+> está registrada para o tipo de nó padrão. <programlisting
 >var nos = Document.nodes()
 for (var i = 0; i &lt; nos.length; ++i){
     nos[i].peso = i;

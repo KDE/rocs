@@ -86,7 +86,7 @@
 ></listitem>
     <listitem
 ><para
->studenten en onderzoekers die willen begrijpen en zien hoe een algoritme werkt, en</para
+>studenten en onderzoekers, die willen zien hoe hun algoritme presteert en</para
 ></listitem>
     <listitem
 ><para
@@ -163,7 +163,7 @@
 <para
 >U kunt ook met het scriptprogramma bestaande eigenschappen vinden en de waarden hiervan wijzigen. In het volgende voorbeeld nemen we aan dat de eigenschap <quote
 >gewicht</quote
-> bestaat voor het standaard kanttype. <programlisting
+> bestaat voor het standaard type knooppunt. <programlisting
 >var knopen = Document.nodes()
 for (var i = 0; i &lt; knopen.length; ++i){
     knopen[i].gewicht = i;
@@ -317,7 +317,7 @@ Console.log("Vertex Cover bevat " + C.length + " knopen.");
 >Graafbewerker</term>
     <listitem
 ><para
->De graafbewerker heeft een zogenaamde "whiteboard", waarop u knopen en kanten kunt plaatsen. Door op een element hierin te dubbelklikken krijgt u het erbij behorende eigenschappenmenu. Met de hulpmiddelen in de <emphasis
+>De graafbewerker heeft een zogenaamde whiteboard, waarop u knooppunten en randen kunt plaatsen. Door op een element hierin te dubbelklikken krijgt u het erbij behorende eigenschappenmenu. Met de hulpmiddelen in de <emphasis
 >Tabbladen in de zijbalk</emphasis
 > kunt u grafen aanmaken en wijzigen.</para>
     <para

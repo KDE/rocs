@@ -203,7 +203,7 @@
 >Propiedades</guibutton
 >. </para>
 <para
->También puede usar el motor de guiones para acceder a las propiedades registradas y modificar su valor. En el ejemplo siguiente se supondrá que la propiedad «weight» está registrada para el tipo de arista por omisión. <programlisting
+>También puede usar el motor de guiones para acceder a las propiedades registradas y modificar su valor. En el ejemplo siguiente se supondrá que la propiedad «weight» está registrada para el tipo de nodo por omisión. <programlisting
 >var nodes = Document.nodes()
 for (var i = 0; i &lt; nodes.length; ++i){
     nodes[i].weight = i;

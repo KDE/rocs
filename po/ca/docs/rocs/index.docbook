@@ -161,7 +161,7 @@
 >Propietats</guibutton
 > per a obrir el diàleg. </para>
 <para
->També podeu emprar el motor de crear scripts per a accedir a les propietats registrades i canviar els seus valors. En el següent exemple se suposa que la propietat «weight» està registrada per al tipus d'aresta predeterminat. <programlisting
+>També podeu emprar el motor de crear scripts per a accedir a les propietats registrades i canviar els seus valors. En el següent exemple se suposa que la propietat «weight» està registrada per al tipus de node predeterminat. <programlisting
 >var nodes = Document.nodes()
 for (var i = 0; i &lt; nodes.length; ++i){
     nodes[i].weight = i;
