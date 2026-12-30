@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2026-12-05 21:27+0300\n"
+"PO-Revision-Date: 2026-12-29 20:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -20,12 +20,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar SOYTETİR, Renan Çakırerk, Kaan ÖZDİNÇER, Emir SARI"
+msgstr "Serdar SOYTETİR, Renan ÇAKIRERK, Kaan ÖZDİNÇER, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -316,7 +316,7 @@ msgstr "a"
 #: editorplugins/assignvalues/assignvalueswidget.ui:192
 #, kde-format
 msgid "Start ID"
-msgstr "Başlangıç kimligi"
+msgstr "Başlangıç kimliği"
 
 #. i18n: ectx: property (text), widget (QLabel, LabelAlphaNumericPrefix)
 #: editorplugins/assignvalues/assignvalueswidget.ui:209
@@ -348,7 +348,7 @@ msgstr "Üst sınır"
 #: editorplugins/generategraph/generategraphwidget.ui:483
 #, kde-format
 msgid "Generator Seed"
-msgstr "Üreteç"
+msgstr "Üreteç tohumu"
 
 #. i18n: ectx: property (text), widget (QLabel, constant_label)
 #: editorplugins/assignvalues/assignvalueswidget.ui:372
@@ -390,7 +390,7 @@ msgstr "Kenarlar:"
 #: editorplugins/assignvalues/assignvalueswidget.ui:482
 #, kde-format
 msgid "Assign values to selected edges."
-msgstr "Seçilen köşelere değerler ata"
+msgstr "Seçilen kenarlara değerler ata"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, applyToNodes)
 #: editorplugins/assignvalues/assignvalueswidget.ui:509
@@ -419,7 +419,7 @@ msgstr "Yanlış Kenar Yönü"
 #: editorplugins/generategraph/generategraphwidget.cpp:529
 #, kde-format
 msgid "Edges in a Directed Acyclical Graph must be directional."
-msgstr "Bir Yönlendirilmiş Düzensiz Grafik’teki kenarlar yönlü olmalıdır."
+msgstr "Bir yönlü döngüsüz grafikteki kenarlar yönlü olmalıdır."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, GenerateGraphWidget)
 #: editorplugins/generategraph/generategraphwidget.ui:14
@@ -473,7 +473,7 @@ msgstr "Rastgele ağaç grafiği"
 #: editorplugins/generategraph/generategraphwidget.ui:56
 #, kde-format
 msgid "Random Dag Graph"
-msgstr "Rastgele asılı uç grafiği"
+msgstr "Rastgele yönlü döngüsüz grafik"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:61
@@ -491,7 +491,7 @@ msgstr "Tam grafik"
 #: editorplugins/generategraph/generategraphwidget.ui:71
 #, kde-format
 msgid "Complete Bipartite"
-msgstr "Tam iki partili"
+msgstr "Tam iki parçalı"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonShowAdvanced)
 #: editorplugins/generategraph/generategraphwidget.ui:91
@@ -661,7 +661,7 @@ msgstr "Grafik Yerleşimi"
 #: editorplugins/graphlayout/graphlayoutwidget.ui:36
 #, kde-format
 msgid "Force Based Layout"
-msgstr "Temelli Yerleşimi Zorla"
+msgstr "Kuvvet Tabanlı Yerleşim"
 
 #. i18n: ectx: property (text), widget (QLabel, areaFactorLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:57
@@ -673,19 +673,19 @@ msgstr "Alan çarpanı:"
 #: editorplugins/graphlayout/graphlayoutwidget.ui:77
 #, kde-format
 msgid "Repelling force:"
-msgstr "Püskürtme gücü:"
+msgstr "İtme kuvveti:"
 
 #. i18n: ectx: property (text), widget (QLabel, attractionForceLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:97
 #, kde-format
 msgid "Attraction force:"
-msgstr "Çekicilik gücü:"
+msgstr "Çekme kuvveti:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, radialTreeLayoutTab)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:119
 #, kde-format
 msgid "Radial Tree Layout"
-msgstr "Radyal Ağaç Yerleşimi"
+msgstr "Işınsal Ağaç Yerleşimi"
 
 #. i18n: ectx: property (text), widget (QLabel, rootLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:134
@@ -709,7 +709,7 @@ msgstr "Ağaç türü:"
 #: editorplugins/graphlayout/graphlayoutwidget.ui:165
 #, kde-format
 msgid "Free tree"
-msgstr "Boş ağaç"
+msgstr "Serbest ağaç"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rootedTreeRadioButton)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:175
@@ -809,7 +809,7 @@ msgstr ""
 #: editorplugins/transformedges/transformedgeswidget.ui:62
 #, kde-format
 msgid "Spanning tree transformation"
-msgstr "Genişleme ağacı dönüşümü"
+msgstr "Kapsayan ağaç dönüşümü"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseSelfEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:69
@@ -875,7 +875,7 @@ msgstr "Dosya biçiminin serileştirilmesinde hata oluştu."
 #: fileformats/tgf/tgffileformat.cpp:29
 #, kde-format
 msgid "Trivial Graph Format (%1)"
-msgstr "Sıradan grafik biçimi (%1)"
+msgstr "Önemsiz Grafik Biçimi (%1)"
 
 #: fileformats/tgf/tgffileformat.cpp:64
 #, kde-format
@@ -1004,7 +1004,7 @@ msgstr "Bir düğümün tanımlayıcısı"
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all nodes."
-msgstr "Düğümleri bir listesini döndürün."
+msgstr "Tüm düğümlerin bir listesini döndürün."
 
 #: kernel/modules/document/document.xml:42
 #, kde-format
@@ -1037,7 +1037,7 @@ msgstr "Belirli bir türdeki tüm kenarların listesini döndürün."
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of an edge type."
-msgstr "Kenar dürünün tanımlayıcısı"
+msgstr "Bir kenar türünün tanımlayıcısı."
 
 #: kernel/modules/document/document.xml:79
 #, kde-format
@@ -1067,7 +1067,7 @@ msgstr "Varsayılan kenar türünün düğümleri arasında bir kenar oluştur"
 #, kde-format
 msgctxt "Scripting API"
 msgid "Start node of the edge."
-msgstr "Kenarın düğümünü başlatın."
+msgstr "Kenarın başlangıç düğümü."
 
 #: kernel/modules/document/document.xml:110
 #, kde-format
