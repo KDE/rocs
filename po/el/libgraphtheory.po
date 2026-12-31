@@ -1,7 +1,7 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# Petros <pvidalis@gmail.com>, 2010.
+# SPDX-FileCopyrightText: 2010, 2026 Petros <pvidalis@gmail.com>
 # Yannis Kaskamanidis <kiolalis@gmail.com>, 2010.
 # Dimitris Kardarakos <dimkard@gmail.com>, 2012, 2013, 2014.
 # Stelios <sstavra@gmail.com>, 2020, 2021.
@@ -10,14 +10,14 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2021-07-08 11:33+0300\n"
-"Last-Translator: Stelios <sstavra@gmail.com>\n"
+"PO-Revision-Date: 2026-12-30 21:49+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 20.04.2\n"
+"X-Generator: Lokalize 25.12.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -70,8 +70,7 @@ msgid "Edges"
 msgstr "Ακμές"
 
 #: dialogs/edgetypeproperties.cpp:38 dialogs/nodetypeproperties.cpp:36
-#, fuzzy, kde-format
-#| msgid "Property Names"
+#, kde-format
 msgid "Property names"
 msgstr "Ονόματα ιδιοτήτων"
 
@@ -113,16 +112,14 @@ msgid "Bidirectional"
 msgstr "Διπλής κατεύθυνσης"
 
 #: dialogs/edgetypeproperties.cpp:54
-#, fuzzy, kde-format
-#| msgid "Direction"
+#, kde-format
 msgid "Direction:"
-msgstr "Κατεύθυνση"
+msgstr "Κατεύθυνση:"
 
 #: dialogs/edgetypeproperties.cpp:61 dialogs/nodetypeproperties.cpp:59
-#, fuzzy, kde-format
-#| msgid "Visibility"
+#, kde-format
 msgid "Visibility:"
-msgstr "Ορατότητα"
+msgstr "Ορατότητα:"
 
 #: dialogs/edgetypeproperties.cpp:137
 #, kde-format
@@ -295,10 +292,9 @@ msgstr "Εκχώρηση σταθερής τιμής"
 
 #. i18n: ectx: property (text), widget (QLabel, IDlabelStartValue)
 #: editorplugins/assignvalues/assignvalueswidget.ui:132
-#, fuzzy, kde-format
-#| msgid "Start ID"
+#, kde-format
 msgid "Start ID:"
-msgstr "Αναγνωριστικό έναρξης"
+msgstr "Αναγνωριστικό έναρξης:"
 
 #. i18n: ectx: property (text), widget (QLabel, LabelInitialString)
 #: editorplugins/assignvalues/assignvalueswidget.ui:167
@@ -374,10 +370,9 @@ msgstr "Κόμβοι:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelProperty)
 #: editorplugins/assignvalues/assignvalueswidget.ui:447
-#, fuzzy, kde-format
-#| msgid "Property Name"
+#, kde-format
 msgid "Property name:"
-msgstr "Όνομα ιδιότητας"
+msgstr "Όνομα ιδιότητας:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomEdges)
 #. i18n: ectx: property (text), widget (QLabel, labelConnection)
@@ -522,10 +517,9 @@ msgstr "Ο τύπος κόμβου για τη δημιουργία των κό�
 
 #. i18n: ectx: property (text), widget (QLabel, labelNodeType)
 #: editorplugins/generategraph/generategraphwidget.ui:119
-#, fuzzy, kde-format
-#| msgid "Node type"
+#, kde-format
 msgid "Node type:"
-msgstr "Τύπος κόμβου"
+msgstr "Τύπος κόμβου:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelIdentifier)
 #: editorplugins/generategraph/generategraphwidget.ui:126
@@ -573,8 +567,7 @@ msgstr "Να επιτρέπονται βρόχοι:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomGeneratorSeed)
 #: editorplugins/generategraph/generategraphwidget.ui:293
-#, fuzzy, kde-format
-#| msgid "Generator Seed:"
+#, kde-format
 msgid "Generator seed:"
 msgstr "Σπόρος γεννήτριας:"
 
@@ -636,17 +629,15 @@ msgstr "Ο τύπος ακμής για τη δημιουργία ακμών τ�
 
 #. i18n: ectx: property (text), widget (QLabel, labelEdgeType)
 #: editorplugins/generategraph/generategraphwidget.ui:607
-#, fuzzy, kde-format
-#| msgid "Edge type"
+#, kde-format
 msgid "Edge type:"
-msgstr "Τύπος ακμής"
+msgstr "Τύπος ακμής:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:614
-#, fuzzy, kde-format
-#| msgid "Graph Generator"
+#, kde-format
 msgid "Graph generator:"
-msgstr "Γεννήτρια γράφου"
+msgstr "Γεννήτρια γράφου:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, nodeTypeSelector)
 #: editorplugins/generategraph/generategraphwidget.ui:621
@@ -750,10 +741,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonMakeComplete)
 #: editorplugins/transformedges/transformedgeswidget.ui:25
-#, fuzzy, kde-format
-#| msgid "Complete Graph"
+#, kde-format
 msgid "Complete graph"
-msgstr "Πλήρης"
+msgstr "Πλήρης γράφος"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonEraseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:35
@@ -763,8 +753,7 @@ msgstr "Αυτή η επιλογή αφαιρεί όλες τις ακμές α�
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:38
-#, fuzzy, kde-format
-#| msgid "Remove all Edges"
+#, kde-format
 msgid "Remove all edges"
 msgstr "Αφαίρεση όλων των ακμών"
 
@@ -780,8 +769,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonReverseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:48
-#, fuzzy, kde-format
-#| msgid "Reverse all Edges"
+#, kde-format
 msgid "Reverse all edges"
 msgstr "Αντιστροφή όλων των ακμών"
 
@@ -819,15 +807,13 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonMakeSpanningtree)
 #: editorplugins/transformedges/transformedgeswidget.ui:62
-#, fuzzy, kde-format
-#| msgid "Spanning Tree Transformation"
+#, kde-format
 msgid "Spanning tree transformation"
-msgstr "Μετασχηματισμός γεννητικού δένδρου"
+msgstr "Μετασχηματισμός σε γεννητικό δένδρο"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseSelfEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:69
-#, fuzzy, kde-format
-#| msgid "Remove all Self Edges"
+#, kde-format
 msgid "Remove all self edges"
 msgstr "Αφαίρεση όλων των βρόχων"
 
@@ -912,10 +898,9 @@ msgid "TikZ (PGF) Format (%1)"
 msgstr "τύπος αποθήκευσης TikZ (PGF) (%1)"
 
 #: graphdocument.cpp:129
-#, fuzzy, kde-format
-#| msgid "default"
+#, kde-format
 msgid "Default"
-msgstr "προκαθορισμένο"
+msgstr "Προκαθορισμένο"
 
 #: graphdocument.cpp:315
 #, kde-format
@@ -957,20 +942,16 @@ msgid "%1: \"to\" is not a valid node object"
 msgstr "%1: «προς» δεν είναι έγκυρο αντικείμενο κόμβου"
 
 #: kernel/documentwrapper.cpp:191
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "%1: \"to\" is not a valid node object"
+#, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"obj\" is not called on an object"
-msgstr "%1: «προς» δεν είναι έγκυρο αντικείμενο κόμβου"
+msgstr "%1: Η κλήση του «obj» δεν γίνεται σε αντικείμενο"
 
 #: kernel/documentwrapper.cpp:210
-#, fuzzy, kde-format
-#| msgctxt "@info:shell"
-#| msgid "%1: \"to\" is not a valid node object"
+#, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"obj\" is neither a valid node or edge object"
-msgstr "%1: «προς» δεν είναι έγκυρο αντικείμενο κόμβου"
+msgstr "%1: Το «obj» δεν είναι έγκυρο αντικείμενο κόμβου ή ακμής"
 
 #: kernel/modules/console/console.xml:7
 #, kde-format
