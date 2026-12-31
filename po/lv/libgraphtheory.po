@@ -1,92 +1,87 @@
-# translation of rocscore.po to Latvian
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
+# Latvian translation for rocs.
+# This file is distributed under the same license as the rocs package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 #
-# Einars Sprugis <einars8@gmail.com>, 2010, 2011, 2012, 2013.
-# Maris Nartiss <maris.kde@gmail.com>, 2013.
 msgid ""
 msgstr ""
-"Project-Id-Version: rocscore\n"
+"Project-Id-Version: rocs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:53+0000\n"
-"PO-Revision-Date: 2013-08-03 13:04+0300\n"
-"Last-Translator: Maris Nartiss <maris.kde@gmail.com>\n"
-"Language-Team: Latvian\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Einārs Sprūģis"
+msgstr "Rihards Priedītis, Einārs Sprūģis"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "einars8@gmail.com"
+msgstr "rprieditis@gmail.com, einars8@gmail.com"
 
 #: dialogs/edgeproperties.cpp:25
 #, kde-format
 msgctxt "@title:window"
 msgid "Edge Properties"
-msgstr ""
+msgstr "Šķautnes īpašības"
 
 #: dialogs/edgeproperties.cpp:80 dialogs/nodeproperties.cpp:86
 #, kde-format
 msgid "Name"
-msgstr ""
+msgstr "Nosaukums"
 
 #: dialogs/edgeproperties.cpp:81 dialogs/nodeproperties.cpp:87
 #, kde-format
 msgid "Value"
-msgstr ""
+msgstr "Vērtība"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, EdgeProperties)
 #: dialogs/edgeproperties.ui:26
 #, kde-format
 msgid "Edge Properties"
-msgstr ""
+msgstr "Šķautnes īpašības"
 
 #. i18n: ectx: property (text), widget (QLabel, labelType)
 #: dialogs/edgeproperties.ui:52 dialogs/nodeproperties.ui:52
-#, fuzzy, kde-format
-#| msgid "Graph Type:"
+#, kde-format
 msgid "Type:"
-msgstr "Grafa tips:"
+msgstr "Tips:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, DynamicProperties)
 #: dialogs/edgeproperties.ui:98 dialogs/nodeproperties.ui:138
 #, kde-format
 msgid "Dynamic Properties"
-msgstr ""
+msgstr "Dinamiskās īpašības"
 
 #: dialogs/edgetypeproperties.cpp:37
 #, kde-format
 msgid "Edges"
-msgstr ""
+msgstr "Šķautnes"
 
 #: dialogs/edgetypeproperties.cpp:38 dialogs/nodetypeproperties.cpp:36
-#, fuzzy, kde-format
-#| msgctxt "NAME OF TRANSLATORS"
-#| msgid "Your names"
+#, kde-format
 msgid "Property names"
-msgstr "Einārs Sprūģis"
+msgstr "Īpašību nosaukumi"
 
 #: dialogs/edgetypeproperties.cpp:43
 #, kde-format
 msgctxt "@title:window"
 msgid "Edge Type Properties"
-msgstr ""
+msgstr "Šķautnes tipa īpašības"
 
 #: dialogs/edgetypeproperties.cpp:48 dialogs/nodetypeproperties.cpp:47
 #, kde-format
 msgid "Name:"
-msgstr ""
+msgstr "Nosaukums:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelId)
 #. i18n: ectx: property (text), widget (QLabel, labelIdentifier)
@@ -95,41 +90,40 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:129
 #, kde-format
 msgid "Identifier:"
-msgstr ""
+msgstr "Identifikators:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelColor)
 #: dialogs/edgetypeproperties.cpp:51 dialogs/nodeproperties.ui:102
 #: dialogs/nodetypeproperties.cpp:52
 #, kde-format
 msgid "Color:"
-msgstr ""
+msgstr "Krāsa:"
 
 #: dialogs/edgetypeproperties.cpp:52 graphdocument.cpp:120
 #, kde-format
 msgid "Unidirectional"
-msgstr ""
+msgstr "Vienvirziena"
 
 #: dialogs/edgetypeproperties.cpp:53 graphdocument.cpp:125
 #, kde-format
 msgid "Bidirectional"
-msgstr ""
+msgstr "Divvirzienu"
 
 #: dialogs/edgetypeproperties.cpp:54
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgid "Direction:"
-msgstr "Savienojums"
+msgstr "Virziens:"
 
 #: dialogs/edgetypeproperties.cpp:61 dialogs/nodetypeproperties.cpp:59
 #, kde-format
 msgid "Visibility:"
-msgstr ""
+msgstr "Redzamība:"
 
 #: dialogs/edgetypeproperties.cpp:137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The selected ID for this edge type."
-msgstr ""
+msgstr "Šim šķautnes tipam izvēlētais ID."
 
 #: dialogs/edgetypeproperties.cpp:141
 #, kde-format
@@ -138,18 +132,20 @@ msgid ""
 "The selected ID is already used for another edge type, please select a "
 "different one."
 msgstr ""
+"Izvēlētais ID jau tiek izmantots citam šķautnes tipam, lūdzu, izvēlieties "
+"citu."
 
 #: dialogs/nodeproperties.cpp:26
 #, kde-format
 msgctxt "@title:window"
 msgid "Node Properties"
-msgstr ""
+msgstr "Virsotnes īpašības"
 
 #: dialogs/nodeproperties.cpp:133
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The selected ID for this node."
-msgstr ""
+msgstr "Šai virsotnei izvēlētais ID."
 
 #: dialogs/nodeproperties.cpp:137
 #, kde-format
@@ -158,36 +154,37 @@ msgid ""
 "The selected ID is already used for another node, please select a different "
 "one."
 msgstr ""
+"Izvēlētais ID jau tiek izmantots citai virsotnei, lūdzu, izvēlieties citu."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, NodeProperties)
 #: dialogs/nodeproperties.ui:26
 #, kde-format
 msgid "Node Properties"
-msgstr ""
+msgstr "Virsotnes īpašības"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelColor)
 #. i18n: ectx: property (toolTip), widget (KColorCombo, color)
 #: dialogs/nodeproperties.ui:99 dialogs/nodeproperties.ui:112
 #, kde-format
 msgid "Node color"
-msgstr ""
+msgstr "Virsotnes krāsa"
 
 #: dialogs/nodetypeproperties.cpp:35
 #, kde-format
 msgid "Nodes"
-msgstr ""
+msgstr "Virsotnes"
 
 #: dialogs/nodetypeproperties.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Node Type Properties"
-msgstr ""
+msgstr "Virsotnes tipa īpašības"
 
 #: dialogs/nodetypeproperties.cpp:133
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The selected ID for this node type."
-msgstr ""
+msgstr "Šim virsotnes tipam izvēlētais ID."
 
 #: dialogs/nodetypeproperties.cpp:137
 #, kde-format
@@ -196,128 +193,129 @@ msgid ""
 "The selected ID is already used for another node type, please select a "
 "different one."
 msgstr ""
+"Izvēlētais ID jau tiek izmantots citam virsotnes tipam, lūdzu, izvēlieties "
+"citu."
 
 #: dialogs/propertieswidget.cpp:33
 #, kde-format
 msgid "Add Property"
-msgstr ""
+msgstr "Pievienot īpašību"
 
 #: dialogs/propertydelegate.cpp:49
 #, kde-format
 msgid "Delete this property."
-msgstr ""
+msgstr "Dzēst šo īpašību."
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:33
 #, kde-format
 msgctxt "@title:window"
 msgid "Assign Values"
-msgstr ""
+msgstr "Piešķirt vērtības"
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:52
 #, kde-format
 msgid "All Data Types"
-msgstr ""
+msgstr "Visi datu tipi"
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:57
-#, fuzzy, kde-format
-#| msgid "Connection"
+#, kde-format
 msgid "All Edge Types"
-msgstr "Savienojums"
+msgstr "Visi šķautņu tipi"
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:81
 #, kde-format
 msgid "Enter Property Name"
-msgstr ""
+msgstr "Ievadiet īpašības nosaukumu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, AssignValuesWidget)
 #: editorplugins/assignvalues/assignvalueswidget.ui:32
 #, kde-format
 msgid "Assign Values"
-msgstr ""
+msgstr "Piešķirt vērtības"
 
 #. i18n: ectx: property (text), widget (QLabel, property_choice_label)
 #: editorplugins/assignvalues/assignvalueswidget.ui:40
 #, kde-format
 msgid "Choose Properties"
-msgstr ""
+msgstr "Izvēlēties īpašības"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonShowAdvanced)
 #: editorplugins/assignvalues/assignvalueswidget.ui:59
 #, kde-format
 msgid "Show advanced options."
-msgstr ""
+msgstr "Rādīt papildu opcijas."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editorplugins/assignvalues/assignvalueswidget.ui:74
 #, kde-format
 msgid "Assignment Method"
-msgstr ""
+msgstr "Piešķiršanas metode"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:81
 #, kde-format
 msgid "Enumerate Items"
-msgstr ""
+msgstr "Numurēt vienumus"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:86
 #, kde-format
 msgid "Enumerate Alpha"
-msgstr ""
+msgstr "Numurēt alfabētiski"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:91
 #, kde-format
 msgid "Enumerate Alpha-Numeric"
-msgstr ""
+msgstr "Numurēt burtciparu"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:96
 #, kde-format
 msgid "Assign Random Integers"
-msgstr ""
+msgstr "Piešķirt nejaušus veselus skaitļus"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:101
 #, kde-format
 msgid "Assign Random Reals"
-msgstr ""
+msgstr "Piešķirt nejaušus reālos skaitļus"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:106
 #, kde-format
 msgid "Assign Constant Value"
-msgstr ""
+msgstr "Piešķirt konstantu vērtību"
 
 #. i18n: ectx: property (text), widget (QLabel, IDlabelStartValue)
 #: editorplugins/assignvalues/assignvalueswidget.ui:132
 #, kde-format
 msgid "Start ID:"
-msgstr ""
+msgstr "Sākuma ID:"
 
 #. i18n: ectx: property (text), widget (QLabel, LabelInitialString)
 #: editorplugins/assignvalues/assignvalueswidget.ui:167
 #, kde-format
 msgid "Initial string"
-msgstr ""
+msgstr "Sākuma virkne"
 
 #. i18n: ectx: property (text), widget (QLineEdit, LineEditInitialString)
 #: editorplugins/assignvalues/assignvalueswidget.ui:174
 #, kde-format
 msgid "a"
-msgstr ""
+msgstr "a"
 
 #. i18n: ectx: property (text), widget (QLabel, LabelAlphaNumericID)
 #: editorplugins/assignvalues/assignvalueswidget.ui:192
 #, kde-format
 msgid "Start ID"
-msgstr ""
+msgstr "Sākuma ID"
 
 #. i18n: ectx: property (text), widget (QLabel, LabelAlphaNumericPrefix)
 #: editorplugins/assignvalues/assignvalueswidget.ui:209
 #, kde-format
 msgid "Prefix"
-msgstr ""
+msgstr "Prefikss"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, label_4)
@@ -325,7 +323,7 @@ msgstr ""
 #: editorplugins/assignvalues/assignvalueswidget.ui:298
 #, kde-format
 msgid "Lower Limit"
-msgstr ""
+msgstr "Apakšējā robeža"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_8)
@@ -333,7 +331,7 @@ msgstr ""
 #: editorplugins/assignvalues/assignvalueswidget.ui:305
 #, kde-format
 msgid "Upper Limit"
-msgstr ""
+msgstr "Augšējā robeža"
 
 #. i18n: ectx: property (text), widget (QLabel, label_dagGeneratorSeed)
 #. i18n: ectx: property (text), widget (QLabel, label_7)
@@ -343,19 +341,19 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:483
 #, kde-format
 msgid "Generator Seed"
-msgstr ""
+msgstr "Ģeneratora sākumvērtība"
 
 #. i18n: ectx: property (text), widget (QLabel, constant_label)
 #: editorplugins/assignvalues/assignvalueswidget.ui:372
 #, kde-format
 msgid "Constant"
-msgstr ""
+msgstr "Konstante"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: editorplugins/assignvalues/assignvalueswidget.ui:400
 #, kde-format
 msgid "Overwrite existing values"
-msgstr ""
+msgstr "Pārrakstīt esošās vērtības"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomNodes)
 #. i18n: ectx: property (text), widget (QLabel, label_randomTreeNodes)
@@ -365,13 +363,13 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:404
 #, kde-format
 msgid "Nodes:"
-msgstr ""
+msgstr "Virsotnes:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelProperty)
 #: editorplugins/assignvalues/assignvalueswidget.ui:447
 #, kde-format
 msgid "Property name:"
-msgstr ""
+msgstr "Īpašības nosaukums:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomEdges)
 #. i18n: ectx: property (text), widget (QLabel, labelConnection)
@@ -379,140 +377,130 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:272
 #, kde-format
 msgid "Edges:"
-msgstr ""
+msgstr "Šķautnes:"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, applyToEdges)
 #: editorplugins/assignvalues/assignvalueswidget.ui:482
 #, kde-format
 msgid "Assign values to selected edges."
-msgstr ""
+msgstr "Piešķirt vērtības izvēlētajām šķautnēm."
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, applyToNodes)
 #: editorplugins/assignvalues/assignvalueswidget.ui:509
 #, kde-format
 msgid "Assign values to selected nodes."
-msgstr ""
+msgstr "Piešķirt vērtības izvēlētajām virsotnēm."
 
 #: editorplugins/generategraph/generategraphwidget.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Generate Graph"
-msgstr ""
+msgstr "Ģenerēt grafu"
 
 #: editorplugins/generategraph/generategraphwidget.cpp:119
 #: editorplugins/generategraph/generategraphwidget.cpp:126
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 (ID %2)"
-msgstr ""
+msgstr "%1 (ID %2)"
 
 #: editorplugins/generategraph/generategraphwidget.cpp:529
 #, kde-format
 msgid "Incorrect Edge Direction"
-msgstr ""
+msgstr "Nepareizs šķautnes virziens"
 
 #: editorplugins/generategraph/generategraphwidget.cpp:529
 #, kde-format
 msgid "Edges in a Directed Acyclical Graph must be directional."
-msgstr ""
+msgstr "Šķautnēm orientētā acikliskā grafā jābūt orientētām."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, GenerateGraphWidget)
 #: editorplugins/generategraph/generategraphwidget.ui:14
 #, kde-format
 msgid "Generate Graph"
-msgstr ""
+msgstr "Ģenerēt grafu"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:22
 #, kde-format
 msgid "Select the graph generator."
-msgstr ""
+msgstr "Izvēlieties grafu ģeneratoru."
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:26
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Graph"
+#, kde-format
 msgid "Mesh Graph"
-msgstr "Grafs"
+msgstr "Režģa grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:31
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Graph"
+#, kde-format
 msgid "Star Graph"
-msgstr "Grafs"
+msgstr "Zvaigznes grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:36
 #, kde-format
 msgid "Circle Graph"
-msgstr ""
+msgstr "Apļa grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:41
 #, kde-format
 msgid "Random Graph"
-msgstr ""
+msgstr "Nejaušs grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:46
 #, kde-format
 msgid "Erdös-Renyi Graph"
-msgstr ""
+msgstr "Erdeša-Renji grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:51
 #, kde-format
 msgid "Random Tree Graph"
-msgstr ""
+msgstr "Nejauša koka grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:56
 #, kde-format
 msgid "Random Dag Graph"
-msgstr ""
+msgstr "Nejaušs DAG grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:61
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Graph"
+#, kde-format
 msgid "Path Graph"
-msgstr "Grafs"
+msgstr "Ceļa grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:66
 #, kde-format
 msgid "Complete Graph"
-msgstr ""
+msgstr "Pilnais grafs"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:71
 #, kde-format
 msgid "Complete Bipartite"
-msgstr ""
+msgstr "Pilnais divdaļīgais"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonShowAdvanced)
 #: editorplugins/generategraph/generategraphwidget.ui:91
 #, kde-format
 msgid "Show advanced settings."
-msgstr ""
+msgstr "Rādīt papildu iestatījumus."
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, identifier)
 #: editorplugins/generategraph/generategraphwidget.ui:106
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "The unique identifier of this data element."
+#, kde-format
 msgid "Set the unique identifier of the generated graph."
-msgstr "Šī datu elementa unikāls identifikators."
+msgstr "Iestatīt ģenerētā grafa unikālo identifikatoru."
 
 #. i18n: ectx: property (text), widget (QLineEdit, identifier)
 #: editorplugins/generategraph/generategraphwidget.ui:109
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Graph"
+#, kde-format
 msgid "Graph"
 msgstr "Grafs"
 
@@ -520,38 +508,37 @@ msgstr "Grafs"
 #: editorplugins/generategraph/generategraphwidget.ui:116
 #, kde-format
 msgid "The node type to create the nodes of the graph with"
-msgstr ""
+msgstr "Virsotņu tips, ar kuru veidot grafa virsotnes"
 
 #. i18n: ectx: property (text), widget (QLabel, labelNodeType)
 #: editorplugins/generategraph/generategraphwidget.ui:119
-#, fuzzy, kde-format
-#| msgid "Graph Type:"
+#, kde-format
 msgid "Node type:"
-msgstr "Grafa tips:"
+msgstr "Virsotņu tips:"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelIdentifier)
 #: editorplugins/generategraph/generategraphwidget.ui:126
 #, kde-format
 msgid "The identifier of the created graph (used for scripting)"
-msgstr ""
+msgstr "Izveidotā grafa identifikators (izmanto skriptēšanā)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_columns)
 #: editorplugins/generategraph/generategraphwidget.ui:148
 #, kde-format
 msgid "Number of Columns:"
-msgstr ""
+msgstr "Kolonnu skaits:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_rows)
 #: editorplugins/generategraph/generategraphwidget.ui:168
 #, kde-format
 msgid "Number of Rows:"
-msgstr ""
+msgstr "Rindu skaits:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_numberSatellite)
 #: editorplugins/generategraph/generategraphwidget.ui:196
 #, kde-format
 msgid "Satellite Nodes:"
-msgstr ""
+msgstr "Satelītvirsotnes:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_numberCircle)
 #. i18n: ectx: property (text), widget (QLabel, labe_pathNodes)
@@ -561,7 +548,7 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:527
 #, kde-format
 msgid "Number of Nodes:"
-msgstr ""
+msgstr "Virsotņu skaits:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomSelfEdges)
 #. i18n: ectx: property (text), widget (QLabel, label_GNPSelfEdges)
@@ -569,25 +556,25 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:332
 #, kde-format
 msgid "Allow self-edges:"
-msgstr ""
+msgstr "Atļaut cilpas:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomGeneratorSeed)
 #: editorplugins/generategraph/generategraphwidget.ui:293
 #, kde-format
 msgid "Generator seed:"
-msgstr ""
+msgstr "Ģeneratora sākumvērtība:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_GNPNodes)
 #: editorplugins/generategraph/generategraphwidget.ui:325
 #, kde-format
 msgid "Nodes (n):"
-msgstr ""
+msgstr "Virsotnes (n):"
 
 #. i18n: ectx: property (text), widget (QLabel, label_GNPEdgeProbability)
 #: editorplugins/generategraph/generategraphwidget.ui:349
 #, kde-format
 msgid "Edge Probability (p):"
-msgstr ""
+msgstr "Šķautnes varbūtība (p):"
 
 #. i18n: ectx: property (text), widget (QLabel, label_GNPGeneratorSeed)
 #. i18n: ectx: property (text), widget (QLabel, label_randomTreeGeneratorSeed)
@@ -595,149 +582,145 @@ msgstr ""
 #: editorplugins/generategraph/generategraphwidget.ui:421
 #, kde-format
 msgid "Generator Seed:"
-msgstr ""
+msgstr "Ģeneratora sākumvērtība:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_numberNodes)
 #: editorplugins/generategraph/generategraphwidget.ui:446
 #, kde-format
 msgid "Number of Nodes"
-msgstr ""
+msgstr "Virsotņu skaits"
 
 #. i18n: ectx: property (text), widget (QLabel, label_edgeProbability)
 #: editorplugins/generategraph/generategraphwidget.ui:463
 #, kde-format
 msgid "Edge Probability"
-msgstr ""
+msgstr "Šķautnes varbūtība"
 
 #. i18n: ectx: property (text), widget (QLabel, label_completeBipartiteNodesLeft)
 #: editorplugins/generategraph/generategraphwidget.ui:549
 #, kde-format
 msgid "Left Set Nodes:"
-msgstr ""
+msgstr "Kreisās kopas virsotnes:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_completeBipartiteNodesRight)
 #: editorplugins/generategraph/generategraphwidget.ui:563
 #, kde-format
 msgid "Right Set Nodes:"
-msgstr ""
+msgstr "Labās kopas virsotnes:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, edgeTypeSelector)
 #: editorplugins/generategraph/generategraphwidget.ui:590
 #, kde-format
 msgid "Select the edge type for connections of the generated graph."
-msgstr ""
+msgstr "Izvēlieties šķautņu tipu ģenerētā grafa savienojumiem."
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelEdgeType)
 #: editorplugins/generategraph/generategraphwidget.ui:604
 #, kde-format
 msgid "The edge type to create the edges of the graph with"
-msgstr ""
+msgstr "Šķautņu tips, ar kuru veidot grafa šķautnes"
 
 #. i18n: ectx: property (text), widget (QLabel, labelEdgeType)
 #: editorplugins/generategraph/generategraphwidget.ui:607
-#, fuzzy, kde-format
-#| msgid "Graph Type:"
+#, kde-format
 msgid "Edge type:"
-msgstr "Grafa tips:"
+msgstr "Šķautņu tips:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:614
 #, kde-format
 msgid "Graph generator:"
-msgstr ""
+msgstr "Grafu ģenerators:"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, nodeTypeSelector)
 #: editorplugins/generategraph/generategraphwidget.ui:621
 #, kde-format
 msgid "Select the node type for node elements of the generated graph."
-msgstr ""
+msgstr "Izvēlieties virsotņu tipu ģenerētā grafa virsotņu elementiem."
 
 #: editorplugins/graphlayout/graphlayoutwidget.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Graph Layout"
-msgstr ""
+msgstr "Grafa izkārtojums"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, GraphLayoutWidget)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:20
 #, kde-format
 msgid "Graph Layout"
-msgstr ""
+msgstr "Grafa izkārtojums"
 
 #. i18n: ectx: attribute (title), widget (QWidget, forceBasedLayoutTab)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:36
 #, kde-format
 msgid "Force Based Layout"
-msgstr ""
+msgstr "Spēkos balstīts izkārtojums"
 
 #. i18n: ectx: property (text), widget (QLabel, areaFactorLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:57
 #, kde-format
 msgid "Area factor:"
-msgstr ""
+msgstr "Laukuma koeficients:"
 
 #. i18n: ectx: property (text), widget (QLabel, repellingForceLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:77
 #, kde-format
 msgid "Repelling force:"
-msgstr ""
+msgstr "Atgrūšanās spēks:"
 
 #. i18n: ectx: property (text), widget (QLabel, attractionForceLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:97
 #, kde-format
 msgid "Attraction force:"
-msgstr ""
+msgstr "Pievilkšanās spēks:"
 
 #. i18n: ectx: attribute (title), widget (QWidget, radialTreeLayoutTab)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:119
 #, kde-format
 msgid "Radial Tree Layout"
-msgstr ""
+msgstr "Radiāls koka izkārtojums"
 
 #. i18n: ectx: property (text), widget (QLabel, rootLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:134
 #, kde-format
 msgid "Center/Root:"
-msgstr ""
+msgstr "Centrs/sakne:"
 
 #. i18n: ectx: property (text), widget (QLabel, nodeSeparationLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:144
 #, kde-format
 msgid "Node separation:"
-msgstr ""
+msgstr "Virsotņu atstatums:"
 
 #. i18n: ectx: property (text), widget (QLabel, treeTypeLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:158
-#, fuzzy, kde-format
-#| msgid "Graph Type:"
+#, kde-format
 msgid "Tree type:"
-msgstr "Grafa tips:"
+msgstr "Koka tips:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeTreeRadioButton)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:165
 #, kde-format
 msgid "Free tree"
-msgstr ""
+msgstr "Brīvs koks"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rootedTreeRadioButton)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:175
-#, fuzzy, kde-format
-#| msgctxt "@title Displayed plugin name"
-#| msgid "RootedTree Structure"
+#, kde-format
 msgid "Rooted tree"
-msgstr "Iesakņota koka struktūra"
+msgstr "Koks ar sakni"
 
 #: editorplugins/transformedges/transformedgeswidget.cpp:23
 #, kde-format
 msgctxt "@title:window"
 msgid "Transform Edges"
-msgstr ""
+msgstr "Transformēt šķautnes"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, TransformEdgesWidget)
 #: editorplugins/transformedges/transformedgeswidget.ui:14
 #, kde-format
 msgid "Transform Edges"
-msgstr ""
+msgstr "Transformēt šķautnes"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonMakeComplete)
 #: editorplugins/transformedges/transformedgeswidget.ui:22
@@ -746,28 +729,26 @@ msgid ""
 "This option connects all nodes of the given graph. The new edges do not have "
 "any preset weights."
 msgstr ""
+"Šī opcija savieno visas dotā grafa virsotnes. Jaunajām šķautnēm nav iepriekš "
+"iestatītu svaru."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonMakeComplete)
 #: editorplugins/transformedges/transformedgeswidget.ui:25
 #, kde-format
 msgid "Complete graph"
-msgstr ""
+msgstr "Pilnais grafs"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonEraseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:35
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return list all edges in the graph."
+#, kde-format
 msgid "This option removes all edges from the given graph."
-msgstr "Atgriezt sarakstu ar visām šķautnēm grafā."
+msgstr "Šī opcija noņem visas šķautnes no dotā grafa."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:38
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of all outgoing edges of this node."
+#, kde-format
 msgid "Remove all edges"
-msgstr "Atgriezt sarakstu ar visām šīs virsotnes izejošajām šķautnēm."
+msgstr "Noņemt visas šķautnes"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonReverseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:45
@@ -776,14 +757,14 @@ msgid ""
 "This option reverses all edges of a directed graph. Note that this does not "
 "apply to undirected graphs."
 msgstr ""
+"Šī opcija apgriež visas orientēta grafa šķautnes. Ņemiet vērā, ka uz "
+"neorientētiem grafiem tas neattiecas."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonReverseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:48
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of all outgoing edges of this node."
+#, kde-format
 msgid "Reverse all edges"
-msgstr "Atgriezt sarakstu ar visām šīs virsotnes izejošajām šķautnēm."
+msgstr "Apgriezt visas šķautnes"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonMakeSpanningtree)
 #: editorplugins/transformedges/transformedgeswidget.ui:59
@@ -803,24 +784,36 @@ msgid ""
 "equals 1. Directed and undirected graphs are processed accordingly.</p></"
 "body></html>"
 msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:9pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Šī opcija izpilda grafā "
+"<span style=\" font-style:italic;\">Prima minimālā pārklājošā koka "
+"algoritmu</span>. Visām šķautnēm bez norādītiem svariem pieņem svaru 1. "
+"Orientētie un neorientētie grafi tiek apstrādāti atbilstoši.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonMakeSpanningtree)
 #: editorplugins/transformedges/transformedgeswidget.ui:62
 #, kde-format
 msgid "Spanning tree transformation"
-msgstr ""
+msgstr "Minimālā pārklājošā koka transformācija"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseSelfEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:69
 #, kde-format
 msgid "Remove all self edges"
-msgstr ""
+msgstr "Noņemt visas cilpas"
 
 #: fileformats/dot/dotfileformat.cpp:41
-#, fuzzy, kde-format
-#| msgid "*.dot *.gv|Graphviz Format"
+#, kde-format
 msgid "Graphviz Format (%1)"
-msgstr "*.dot *.gv|Graphviz formāts"
+msgstr "Graphviz formāts (%1)"
 
 #: fileformats/dot/dotfileformat.cpp:51 fileformats/gml/gmlfileformat.cpp:52
 #: fileformats/rocs1/rocs1fileformat.cpp:53
@@ -828,103 +821,95 @@ msgstr "*.dot *.gv|Graphviz formāts"
 #: fileformats/tgf/tgffileformat.cpp:43
 #, kde-format
 msgid "Could not open file \"%1\" in read mode: %2"
-msgstr "Neizdevās atvērt failu \"%1\" lasīšanas režīmā: %2"
+msgstr "Nevarēja atvērt datni „%1“ lasīšanas režīmā: %2"
 
 #: fileformats/dot/dotfileformat.cpp:56 fileformats/gml/gmlfileformat.cpp:58
 #, kde-format
 msgid "Could not parse file \"%1\"."
-msgstr "Neizdevās parsēt failu \"%1\"."
+msgstr "Nevarēja parsēt datni „%1“."
 
 #: fileformats/dot/dotfileformat.cpp:69 fileformats/gml/gmlfileformat.cpp:72
 #, kde-format
 msgid "Cannot open file %1 to write document. Error: %2"
-msgstr "Neizdevās atvērt failu %1, lai ierakstītu dokumentu. Kļūda:%2"
+msgstr "Nevar atvērt datni %1, lai ierakstītu dokumentu. Kļūda: %2"
 
 #: fileformats/gml/gmlfileformat.cpp:42
-#, fuzzy, kde-format
-#| msgid "*.gml|Graph Markup Language Format"
+#, kde-format
 msgid "Graph Markup Language Format (%1)"
-msgstr "*.gml|Graph Markup Language formāts"
+msgstr "Graph Markup Language formāts (%1)"
 
 #: fileformats/rocs1/rocs1fileformat.cpp:34
-#, fuzzy, kde-format
-#| msgid "*.graph|Rocs Graph File Format"
+#, kde-format
 msgid "Rocs 1 Graph File Format (%1)"
-msgstr "*.graph|Rocs grafu failu formāts"
+msgstr "Rocs 1 grafa datnes formāts (%1)"
 
 #: fileformats/rocs1/rocs1fileformat.cpp:253
 #: fileformats/rocs2/rocs2fileformat.cpp:202
 #: fileformats/tgf/tgffileformat.cpp:93 fileformats/tikz/tikzfileformat.cpp:49
 #, kde-format
 msgid "Could not open file \"%1\" in write mode: %2"
-msgstr "Neizdevās atvērt failu \"%1\" rakstīšanas režīmā: %2"
+msgstr "Nevarēja atvērt datni „%1“ rakstīšanas režīmā: %2"
 
 #: fileformats/rocs1/rocs1fileformat.cpp:263
 #, kde-format
 msgid "Could not write data, aborting. Error: %1."
-msgstr "Neizdevās ierakstīt datus, pārtrauc. Kļūda: %1."
+msgstr "Nevarēja ierakstīt datus, pārtrauc. Kļūda: %1."
 
 #: fileformats/rocs2/rocs2fileformat.cpp:31
-#, fuzzy, kde-format
-#| msgid "*.graph|Rocs Graph File Format"
+#, kde-format
 msgid "Rocs Graph Format (%1)"
-msgstr "*.graph|Rocs grafu failu formāts"
+msgstr "Rocs grafa formāts (%1)"
 
 #: fileformats/rocs2/rocs2fileformat.cpp:303
 #, kde-format
 msgid "Error on serializing file format to file."
-msgstr ""
+msgstr "Kļūda, serializējot datnes formātu datnē."
 
 #: fileformats/tgf/tgffileformat.cpp:29
-#, fuzzy, kde-format
-#| msgid "*.tgf|Trivial Graph Format"
+#, kde-format
 msgid "Trivial Graph Format (%1)"
-msgstr "*.tgf|Trivial Graph Format"
+msgstr "Trivial Graph Format (%1)"
 
 #: fileformats/tgf/tgffileformat.cpp:64
 #, kde-format
 msgid "Could not parse file. Identifier \"%1\" is used more than once."
 msgstr ""
-"Neizdevās parsēt failu. Identifikators \"%1\" tiek izmantots vairāk nekā "
-"vienu reizi."
+"Nevarēja parsēt datni. Identifikators „%1“ tiek izmantots vairāk nekā vienu "
+"reizi."
 
 #: fileformats/tgf/tgffileformat.cpp:76
 #, kde-format
 msgid "Could not parse file. Edge from \"%1\" to \"%2\" uses undefined nodes."
 msgstr ""
-"Neizdevās parsēt failu. Šķautne no \"%1\" līdz \"%2\" izmanto nedefinētas "
-"virsotnes."
+"Nevarēja parsēt datni. Šķautne no „%1“ uz „%2“ izmanto nedefinētas virsotnes."
 
 #: fileformats/tikz/tikzfileformat.cpp:30
-#, fuzzy, kde-format
-#| msgid "*.pgf|TikZ (PGF) Format"
+#, kde-format
 msgid "TikZ (PGF) Format (%1)"
-msgstr "*.pgf|TikZ (PGF) formāts"
+msgstr "TikZ (PGF) formāts (%1)"
 
 #: graphdocument.cpp:129
 #, kde-format
 msgid "Default"
-msgstr ""
+msgstr "Noklusējums"
 
 #: graphdocument.cpp:315
-#, fuzzy, kde-format
-#| msgctxt "@label:inlistbox"
-#| msgid "Graph"
+#, kde-format
 msgctxt "@title:tab initial title for graph document"
 msgid "New Graph"
-msgstr "Grafs"
+msgstr "Jauns grafs"
 
 #: kernel/documentwrapper.cpp:89
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: no node with ID %2 registered"
-msgstr ""
+msgstr "%1: nav reģistrēta virsotne ar ID %2"
 
 #: kernel/documentwrapper.cpp:116 kernel/nodewrapper.cpp:109
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: node type ID %2 not registered"
-msgstr ""
+msgstr "%1: virsotnes tipa ID %2 nav reģistrēts"
 
 #: kernel/documentwrapper.cpp:151 kernel/edgewrapper.cpp:87
 #: kernel/nodewrapper.cpp:138 kernel/nodewrapper.cpp:172
@@ -933,91 +918,58 @@ msgstr ""
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: edge type ID %2 not registered"
-msgstr ""
+msgstr "%1: šķautnes tipa ID %2 nav reģistrēts"
 
 #: kernel/documentwrapper.cpp:175
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"from\" is not a valid node object"
-msgstr ""
+msgstr "%1: „from“ nav derīgs virsotnes objekts"
 
 #: kernel/documentwrapper.cpp:180
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"to\" is not a valid node object"
-msgstr ""
+msgstr "%1: „to“ nav derīgs virsotnes objekts"
 
 #: kernel/documentwrapper.cpp:191
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"obj\" is not called on an object"
-msgstr ""
+msgstr "%1: „obj“ netiek izsaukts objektam"
 
 #: kernel/documentwrapper.cpp:210
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"obj\" is neither a valid node or edge object"
-msgstr ""
+msgstr "%1: „obj“ nav ne derīgs virsotnes, ne šķautnes objekts"
 
 #: kernel/modules/console/console.xml:7
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "\n"
-#| "            The Console object allows you to print messages of different "
-#| "importance to a log.\n"
-#| "        "
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "The global Console object allows you to print messages of different "
 "importance to a log."
 msgstr ""
-"\n"
-"            Konsoles objekts ļauj jums drukāt žurnālā dažāda svarīguma "
-"ziņojumus.\n"
-"        "
+"Globālais objekts Console ļauj drukāt žurnālā dažāda svarīguma ziņojumus."
 
 #: kernel/modules/console/console.xml:17
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "\n"
-#| "                    Print the given message of normal severity.\n"
-#| "                "
+#, kde-format
 msgctxt "Scripting API"
 msgid "Print the given message of normal severity."
-msgstr ""
-"\n"
-"                    Drukāt doto ziņojumu ar normālu svarīguma pakāpi.\n"
-"                "
+msgstr "Drukāt doto parasta svarīguma ziņojumu."
 
 #: kernel/modules/console/console.xml:31
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "\n"
-#| "                    Print the given debug message.\n"
-#| "                "
+#, kde-format
 msgctxt "Scripting API"
 msgid "Print the given debug message."
-msgstr ""
-"\n"
-"                    Drukāt doto atkļūdošanas ziņojumu.\n"
-"                "
+msgstr "Drukāt doto atkļūdošanas ziņojumu."
 
 #: kernel/modules/console/console.xml:45
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "\n"
-#| "                    Print the given error message of high severity.\n"
-#| "                "
+#, kde-format
 msgctxt "Scripting API"
 msgid "Print the given error message of high severity."
-msgstr ""
-"\n"
-"                    Drukāt doto ziņojumu ar augstu svarīguma pakāpi.\n"
-"                "
+msgstr "Drukāt doto augsta svarīguma kļūdas ziņojumu."
 
 #: kernel/modules/document/document.xml:9
 #, kde-format
@@ -1026,58 +978,50 @@ msgid ""
 "\n"
 "The document object provides access to all elements.\n"
 msgstr ""
+"\n"
+"Dokumenta objekts nodrošina piekļuvi visiem elementiem.\n"
 
 #: kernel/modules/document/document.xml:19
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return list all nodes in the graph of specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return the node with specified ID."
-msgstr "Atgriezt sarakstu ar visām virsotnēm grafā ar norādīto tipu."
+msgstr "Atgriezt virsotni ar norādīto ID."
 
 #: kernel/modules/document/document.xml:26
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of a node."
-msgstr ""
+msgstr "Virsotnes identifikators."
 
 #: kernel/modules/document/document.xml:33
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return list all nodes in the graph."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all nodes."
-msgstr "Atgriezt sarakstu ar visām virsotnēm grafā."
+msgstr "Atgriezt visu virsotņu sarakstu."
 
 #: kernel/modules/document/document.xml:42
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return list all nodes in the graph of specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all nodes of specified type."
-msgstr "Atgriezt sarakstu ar visām virsotnēm grafā ar norādīto tipu."
+msgstr "Atgriezt visu norādītā tipa virsotņu sarakstu."
 
 #: kernel/modules/document/document.xml:49
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of a node type."
-msgstr ""
+msgstr "Virsotnes tipa identifikators."
 
 #: kernel/modules/document/document.xml:56
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of all outgoing edges of this node."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all edges."
-msgstr "Atgriezt sarakstu ar visām šīs virsotnes izejošajām šķautnēm."
+msgstr "Atgriezt visu šķautņu sarakstu."
 
 #: kernel/modules/document/document.xml:65
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return list all edges in the graph of specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all edges of specified type."
-msgstr "Atgriezt sarakstu ar visām šķautnēm grafā ar norādīto tipu."
+msgstr "Atgriezt visu norādītā tipa šķautņu sarakstu."
 
 #: kernel/modules/document/document.xml:72 kernel/modules/document/node.xml:72
 #: kernel/modules/document/node.xml:95 kernel/modules/document/node.xml:118
@@ -1086,93 +1030,70 @@ msgstr "Atgriezt sarakstu ar visām šķautnēm grafā ar norādīto tipu."
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of an edge type."
-msgstr ""
+msgstr "Šķautnes tipa identifikators."
 
 #: kernel/modules/document/document.xml:79
 #, kde-format
 msgctxt "Scripting API"
 msgid "Create node at position (x,y)."
-msgstr ""
+msgstr "Izveidot virsotni pozīcijā (x,y)."
 
 #: kernel/modules/document/document.xml:86
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "The x-coordinate of this data element."
+#, kde-format
 msgctxt "Scripting API"
 msgid "X-coordinate of the node."
-msgstr "Šī datu elementa x-koordināta."
+msgstr "Virsotnes x koordināta."
 
 #: kernel/modules/document/document.xml:91
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "The x-coordinate of this data element."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Y-coordinate of the node."
-msgstr "Šī datu elementa x-koordināta."
+msgstr "Virsotnes y koordināta."
 
 #: kernel/modules/document/document.xml:98
 #, kde-format
 msgctxt "Scripting API"
 msgid "Create edge between the given nodes of default edge type."
-msgstr ""
+msgstr "Izveidot noklusējuma tipa šķautni starp dotajām virsotnēm."
 
 #: kernel/modules/document/document.xml:105
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Add a new property to the connection."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Start node of the edge."
-msgstr "Pievienot savienojumam jaunu īpašību."
+msgstr "Šķautnes sākuma virsotne."
 
 #: kernel/modules/document/document.xml:110
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Add a new property to the connection."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Target node of the edge."
-msgstr "Pievienot savienojumam jaunu īpašību."
+msgstr "Šķautnes mērķa virsotne."
 
 #: kernel/modules/document/document.xml:117
 #, kde-format
 msgctxt "Scripting API"
 msgid "Delete the given node."
-msgstr ""
+msgstr "Dzēst doto virsotni."
 
 #: kernel/modules/document/document.xml:124
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Add a new property to the connection."
+#, kde-format
 msgctxt "Scripting API"
 msgid "The node to be deleted."
-msgstr "Pievienot savienojumam jaunu īpašību."
+msgstr "Dzēšamā virsotne."
 
 #: kernel/modules/document/document.xml:131
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "\n"
-#| "                    Print the given debug message.\n"
-#| "                "
+#, kde-format
 msgctxt "Scripting API"
 msgid "Delete the given edge."
-msgstr ""
-"\n"
-"                    Drukāt doto atkļūdošanas ziņojumu.\n"
-"                "
+msgstr "Dzēst doto šķautni."
 
 #: kernel/modules/document/document.xml:138
 #, kde-format
 msgctxt "Scripting API"
 msgid "The edge to be deleted."
-msgstr ""
+msgstr "Dzēšamā šķautne."
 
 #: kernel/modules/document/edge.xml:9
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "\n"
-#| "An Edge is the connection of two GraphNodes. Edges can be directed or "
-#| "undirected, depending on their type.\n"
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "\n"
@@ -1180,8 +1101,8 @@ msgid ""
 "undirected, depending on their type.\n"
 msgstr ""
 "\n"
-"Šķautne ir savienojums starp divām grafu virsotnēm. Šķautnes var būt "
-"orientētas vai neorientētas, atkarībā no to tipa.\n"
+"Šķautne ir divu virsotņu savienojums. Šķautnes var būt orientētas vai "
+"neorientētas atkarībā no to tipa.\n"
 
 #: kernel/modules/document/edge.xml:17
 #, kde-format
@@ -1190,28 +1111,26 @@ msgid ""
 "Read and set the identifier of the edge's type. If setting, the edge type "
 "identifier must exist."
 msgstr ""
+"Nolasīt un iestatīt šķautnes tipa identifikatoru. Iestatot šķautnes tipa "
+"identifikatoram jāpastāv."
 
 #: kernel/modules/document/edge.xml:26
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return head node of the list."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return the origin node of the edge."
-msgstr "Atgriezt saraksta galvas virsotni."
+msgstr "Atgriezt šķautnes sākuma virsotni."
 
 #: kernel/modules/document/edge.xml:35
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return head node of the list."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return the target node of the edge."
-msgstr "Atgriezt saraksta galvas virsotni."
+msgstr "Atgriezt šķautnes mērķa virsotni."
 
 #: kernel/modules/document/edge.xml:44
 #, kde-format
 msgctxt "Scripting API"
 msgid "Returns true if the edge's type is directed, otherwise false."
-msgstr ""
+msgstr "Atgriež patiesu, ja šķautnes tips ir orientēts, citādi — nepatiesu."
 
 #: kernel/modules/document/node.xml:11
 #, kde-format
@@ -1224,30 +1143,30 @@ msgid ""
 "Note that dynamic properties are only available after script execution, if "
 "they are registered for the node's type.\n"
 msgstr ""
+"\n"
+"Virsotne ir grafa datu elements.\n"
+"Tai var būt patvaļīgas dinamiskās īpašības, kas tiek iestatītas redaktorā "
+"vai vienkārši piešķirtas izpildes laikā.\n"
+"Ņemiet vērā, ka dinamiskās īpašības pēc skripta izpildes ir pieejamas tikai "
+"tad, ja tās ir reģistrētas virsotnes tipam.\n"
 
 #: kernel/modules/document/node.xml:19
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "The unique identifier of this data element."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Read and set the unique identifier of this node."
-msgstr "Šī datu elementa unikāls identifikators."
+msgstr "Nolasīt un iestatīt šīs virsotnes unikālo identifikatoru."
 
 #: kernel/modules/document/node.xml:26
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "The x-coordinate of this data element."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Read and set the x-coordinate of the node."
-msgstr "Šī datu elementa x-koordināta."
+msgstr "Nolasīt un iestatīt virsotnes x koordinātu."
 
 #: kernel/modules/document/node.xml:33
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "The y-coordinate of this data element."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Read and set the y-coordinate of the node."
-msgstr "Šī datu elementa y-koordināta."
+msgstr "Nolasīt un iestatīt virsotnes y koordinātu."
 
 #: kernel/modules/document/node.xml:40
 #, kde-format
@@ -1256,6 +1175,8 @@ msgid ""
 "Read and set the color string of this node in hex values (e.g., \"#ff0000\" "
 "for red)."
 msgstr ""
+"Nolasīt un iestatīt šīs virsotnes krāsas virkni heksadecimālās vērtībās "
+"(piem., „#ff0000“ sarkanai)."
 
 #: kernel/modules/document/node.xml:47
 #, kde-format
@@ -1264,562 +1185,159 @@ msgid ""
 "Read and set the identifier of the node's type. If setting, the node type "
 "identifier must exist."
 msgstr ""
+"Nolasīt un iestatīt virsotnes tipa identifikatoru. Iestatot virsotnes tipa "
+"identifikatoram jāpastāv."
 
 #: kernel/modules/document/node.xml:56
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of all edges (incoming and outgoing) of this node."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all edges (incoming and outgoing) of this node."
-msgstr ""
-"Atgriezt sarakstu ar visām no šīs virsotnes izejošajām šķautnēm (ienākošajām "
-"un izejošajām)."
+msgstr "Atgriezt visu šīs virsotnes šķautņu (ienākošo un izejošo) sarakstu."
 
 #: kernel/modules/document/node.xml:65
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return a list of all edges (incoming and outgoing) of this node of a "
-#| "specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "Return a list of all edges (incoming and outgoing) of this node of a "
 "specified type."
 msgstr ""
-"Atgriezt sarakstu ar visām šīs virsotnes (ar norādīto tipu) šķautnēm "
-"(ienākošajām un izejošajām)."
+"Atgriezt visu šīs virsotnes norādītā tipa šķautņu (ienākošo un izejošo) "
+"sarakstu."
 
 #: kernel/modules/document/node.xml:79
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of incoming edges of this node."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of incoming edges of this node."
-msgstr "Atgriezt sarakstu ar visām šīs virsotnes ienākošajām šķautnēm."
+msgstr "Atgriezt šīs virsotnes ienākošo šķautņu sarakstu."
 
 #: kernel/modules/document/node.xml:88
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return a list of all incoming edges of this node of a specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all incoming edges of this node of a specified type."
-msgstr ""
-"Atgriezt sarakstu ar visām šīs virsotnes (ar norādīto tipu) ienākošajām "
-"šķautnēm."
+msgstr "Atgriezt visu šīs virsotnes norādītā tipa ienākošo šķautņu sarakstu."
 
 #: kernel/modules/document/node.xml:102
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of all outgoing edges of this node."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all outgoing edges of this node."
-msgstr "Atgriezt sarakstu ar visām šīs virsotnes izejošajām šķautnēm."
+msgstr "Atgriezt visu šīs virsotnes izejošo šķautņu sarakstu."
 
 #: kernel/modules/document/node.xml:111
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return a list of all outgoing edges of this node of a specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all outgoing edges of this node of a specified type."
-msgstr ""
-"Atgriezt sarakstu ar visām šīs virsotnes (ar norādīto tipu) izejošajām "
-"šķautnēm."
+msgstr "Atgriezt visu šīs virsotnes norādītā tipa izejošo šķautņu sarakstu."
 
 #: kernel/modules/document/node.xml:125
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return list all nodes connected to this node. This method respects if "
-#| "edges are directed."
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "Return list all nodes connected to this node. This method respects if edges "
 "are directed."
 msgstr ""
-"Atgriezt sarakstu ar šajai virsotnēm pievienotajām virsotnēm. Šajā metodē ir "
-"nozīme tam, vai šķautnes ir orientētas."
+"Atgriezt sarakstu ar visām virsotnēm, kas savienotas ar šo virsotni. Šī "
+"metode ņem vērā, vai šķautnes ir orientētas."
 
 #: kernel/modules/document/node.xml:134
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return list all nodes connected to this node. This method respects if "
-#| "edges are directed."
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "Return list all nodes connected to this node via an edge of specified type. "
 "This method respects if edges are directed."
 msgstr ""
-"Atgriezt sarakstu ar šajai virsotnēm pievienotajām virsotnēm. Šajā metodē ir "
-"nozīme tam, vai šķautnes ir orientētas."
+"Atgriezt sarakstu ar visām virsotnēm, kas savienotas ar šo virsotni ar "
+"norādītā tipa šķautni. Šī metode ņem vērā, vai šķautnes ir orientētas."
 
 #: kernel/modules/document/node.xml:148
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return list all nodes connected to this node. This method respects if "
-#| "edges are directed."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all nodes connected to this node by an incoming edge."
 msgstr ""
-"Atgriezt sarakstu ar šajai virsotnēm pievienotajām virsotnēm. Šajā metodē ir "
-"nozīme tam, vai šķautnes ir orientētas."
+"Atgriezt sarakstu ar visām virsotnēm, kas savienotas ar šo virsotni ar "
+"ienākošu šķautni."
 
 #: kernel/modules/document/node.xml:157
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return a list of all incoming edges of this node of a specified type."
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "Return a list all nodes connected to this node by an incoming edge of "
 "specified type."
 msgstr ""
-"Atgriezt sarakstu ar visām šīs virsotnes (ar norādīto tipu) ienākošajām "
-"šķautnēm."
+"Atgriezt sarakstu ar visām virsotnēm, kas savienotas ar šo virsotni ar "
+"norādītā tipa ienākošu šķautni."
 
 #: kernel/modules/document/node.xml:171
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return list all nodes connected to this node. This method respects if "
-#| "edges are directed."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return list all nodes connected to this node by an outgoing edge."
 msgstr ""
-"Atgriezt sarakstu ar šajai virsotnēm pievienotajām virsotnēm. Šajā metodē ir "
-"nozīme tam, vai šķautnes ir orientētas."
+"Atgriezt sarakstu ar visām virsotnēm, kas savienotas ar šo virsotni ar "
+"izejošu šķautni."
 
 #: kernel/modules/document/node.xml:180
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid ""
-#| "Return list all nodes connected to this node. This method respects if "
-#| "edges are directed."
+#, kde-format
 msgctxt "Scripting API"
 msgid ""
 "Return list all nodes connected to this node by an outgoing edge of "
 "specified type."
 msgstr ""
-"Atgriezt sarakstu ar šajai virsotnēm pievienotajām virsotnēm. Šajā metodē ir "
-"nozīme tam, vai šķautnes ir orientētas."
+"Atgriezt sarakstu ar visām virsotnēm, kas savienotas ar šo virsotni ar "
+"norādītā tipa izejošu šķautni."
 
 #: kernel/modules/document/node.xml:194
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Return a list of all edges of this node to the specified node."
+#, kde-format
 msgctxt "Scripting API"
 msgid "Return list of distances to specified targets in same order."
-msgstr ""
-"Atgriezt sarakstu ar visām šīs virsotnes šķautnēm uz norādīto virsotni."
+msgstr "Atgriezt attālumu sarakstu līdz norādītajiem mērķiem tādā pašā secībā."
 
 #: kernel/modules/document/node.xml:201
 #, kde-format
 msgctxt "Scripting API"
 msgid "Name of edge property that holds the edge length."
-msgstr ""
+msgstr "Šķautnes īpašības nosaukums, kurā glabājas šķautnes garums."
 
 #: kernel/modules/document/node.xml:206
 #, kde-format
 msgctxt "Scripting API"
 msgid "List of nodes to that the distances shall be computed."
-msgstr ""
+msgstr "Virsotņu saraksts, līdz kurām jāaprēķina attālumi."
 
 #: org/kde/rocs/Scene.qml:58
 #, kde-format
 msgid "Select & Move"
-msgstr ""
+msgstr "Izvēlēties un pārvietot"
 
 #: org/kde/rocs/Scene.qml:60
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Add a new property to the connection."
+#, kde-format
 msgid "Select and move elements on the scene"
-msgstr "Pievienot savienojumam jaunu īpašību."
+msgstr "Izvēlēties un pārvietot elementus ainā"
 
 #: org/kde/rocs/Scene.qml:67
 #, kde-format
 msgid "Create Node"
-msgstr ""
+msgstr "Izveidot virsotni"
 
 #: org/kde/rocs/Scene.qml:70
-#, fuzzy, kde-format
-#| msgctxt "Scripting API Description"
-#| msgid "Add a new property to the connection."
+#, kde-format
 msgid "Add a node to the scene"
-msgstr "Pievienot savienojumam jaunu īpašību."
+msgstr "Pievienot virsotni ainai"
 
 #: org/kde/rocs/Scene.qml:86
 #, kde-format
 msgid "Create Edge"
-msgstr ""
+msgstr "Izveidot šķautni"
 
 #: org/kde/rocs/Scene.qml:89
 #, kde-format
 msgid "Create an edge between two nodes"
-msgstr ""
+msgstr "Izveidot šķautni starp divām virsotnēm"
 
 #: org/kde/rocs/Scene.qml:94
-#, fuzzy, kde-format
-#| msgid "Element"
+#, kde-format
 msgid "Delete Element"
-msgstr "Elements"
+msgstr "Dzēst elementu"
 
 #: org/kde/rocs/Scene.qml:97
-#, fuzzy, kde-format
-#| msgid "Element"
+#, kde-format
 msgid "Delete element from scene"
-msgstr "Elements"
-
-#~ msgctxt "@info status message after successful script execution"
-#~ msgid "<i>Execution Finished</i>"
-#~ msgstr "<i>Izpilde pabeigta</i>"
-
-#, fuzzy
-#~| msgid "Connection"
-#~ msgid "unidirectional"
-#~ msgstr "Savienojums"
-
-#, fuzzy
-#~| msgid "Connection"
-#~ msgid "bidirectional"
-#~ msgstr "Savienojums"
-
-#~ msgid "Could not set data type for node %1: data type does not exist."
-#~ msgstr "Neizdevās iestatīt datu tipu mezglam %1: datu tips neeksistē."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "\n"
-#~ "An abstract data element is a unit of information that belongs to an "
-#~ "abstract data structure and possibly is connected to other data elements "
-#~ "by pointers.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Abstrakts datu elements ir informācijas vienība, kas pieder abstrakto "
-#~ "datu struktūra, un, iespējams, ir savienota ar citiem datu elementiem ar "
-#~ "rādītāju palīdzību.\n"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "The size of this data element."
-#~ msgstr "Šī datu elementa izmērs."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "The color of this data element stated as hexadecimal value."
-#~ msgstr "Krāsa šim datu elementam, norādīta kā heksadecimāla vērtība."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "\n"
-#~ "An abstract data structure defines a set of data elements and possible "
-#~ "connections between them.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Abstraktā datu struktūra definē datu elementu kopu un iespējamos "
-#~ "savienojumus starp tiem.\n"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "The unique name of this data structure."
-#~ msgstr "Šīs datu struktūras unikāls nosaukums."
-
-#~ msgid "The method \"%1\" is deprecated, please use \"%2\" instead."
-#~ msgstr "Metode \"%1\" ir novecojusi, lūdzu, tās vietā izmantojiet \"%2\"."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "\n"
-#~ "A node is the data element of a graph.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Virsotne ir grafa datu elements.\n"
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "Graph Structure"
-#~ msgstr "Grafa struktūra"
-
-#~ msgctxt "coordinate axis"
-#~ msgid "x"
-#~ msgstr "x"
-
-#~ msgctxt "coordinate axis"
-#~ msgid "y"
-#~ msgstr "y"
-
-#~ msgid "Size"
-#~ msgstr "Izmērs"
-
-#~ msgctxt ""
-#~ "@label:inlistbox graph for which several edges between same nodes may "
-#~ "exist"
-#~ msgid "Multigraph"
-#~ msgstr "Multigrafs"
-
-#~ msgid "Cannot create edge: nodes are not defined."
-#~ msgstr "Neizdevās izveidot šķautni: nav definētas virsotnes."
-
-#~ msgid "Cannot create edge: pointer type %1 not defined"
-#~ msgstr "Neizdevās izveidot šķautni: nav definēts rādītāja tips %1"
-
-#~ msgid "The global method \"%1\" is deprecated, please use \"%2\" instead."
-#~ msgstr ""
-#~ "Globālā metode \"%1\" ir novecojusi, lūdzu, tās vietā izmantojiet \"%2\"."
-
-#~ msgid ""
-#~ "This action will probably remove some edges. Do you want to continue?"
-#~ msgstr ""
-#~ "Šī darbība, visticamāk, dzēsīs dažas šķautnes. Vai vēlaties turpināt?"
-
-#~ msgid "Could not add back-edge (%1->%2) to undirected graph."
-#~ msgstr ""
-#~ "Neizdevās pievienot aizmugures šķautni (%1->%2) neorientētajam grafam."
-
-#~ msgid "Could not add existing edge (%1->%2): this graph is no multigraph."
-#~ msgstr ""
-#~ "Neizdevās pievienot eksistējošu šķautni (%1->%2): šis grafs nav "
-#~ "multigrafs."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "\n"
-#~ "A graph objects holds the information of a data structure of type \"Graph"
-#~ "\".\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Grafa objekti satur informāciju par datu struktūru ar tipu \"Grafs\".\n"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "Create a new node of the specified type and return the created node. If "
-#~ "the type is not registered, no node is created."
-#~ msgstr ""
-#~ "Izveidot jaunu virsotni ar norādīto tipu un atgriezt izveidoto virsotni. "
-#~ "Ja tips nav reģistrēts, virsotne netiks izveidota."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "Create a new node of default type and return the created node."
-#~ msgstr ""
-#~ "Izveidot jaunu virsotni ar noklusēto tipu un atgriezt izveidoto virsotni."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "Create an edge from node \"from\" to node \"to\" of the specified type "
-#~ "and return the created edge. If the type is not registered, no edge is "
-#~ "created."
-#~ msgstr ""
-#~ "Izveidot šķautni ar norādīto tipu no virsotnes \"no\" uz virsotni \"uz\", "
-#~ "un atgriezt izveidoto šķautni. Ja tips nav reģistrēts, šķautne netiks "
-#~ "izveidota."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "Create an edge from node \"from\" to node \"to\" of default type and "
-#~ "return the created edge."
-#~ msgstr ""
-#~ "Izveidot šķautni ar noklusēto tipu no virsotnes \"no\" uz virsotni \"uz"
-#~ "\", un atgriezt izveidoto šķautni."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "Returns an array of shortest path lengths from this node to every other "
-#~ "node in the graph."
-#~ msgstr ""
-#~ "Atgriež masīvu ar īsākajiem ceļu garumiem no šīs virsotnes uz katru no "
-#~ "citām virsotnēm grafā."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "\n"
-#~ "A node is the data element of a linked list.\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Virsotne ir saistītā saraksta datu elements.\n"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "Set pointer of this list node to the target node."
-#~ msgstr "Iestatīt šī saraksta virsotnes rādītāju uz mērķa virsotni."
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "Linked List Structure"
-#~ msgstr "Saistīta saraksta struktūra"
-
-#~ msgid "Front value"
-#~ msgstr "Priekšējā vērtība"
-
-#~ msgid "Data '%1' has more than one out pointer."
-#~ msgstr "Datiem '%1' ir vairāk nekā viens rādītājs."
-
-#~ msgid "Cannot convert document '%1'"
-#~ msgstr "Neizdevās pārveidot dokumentu '%1'"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "\n"
-#~ "A list objects holds the information of a data structure of type \"Linked "
-#~ "List\".\n"
-#~ msgstr ""
-#~ "\n"
-#~ "Saraksta objekti satur informāciju par datu struktūru ar tipu \"Saistīts "
-#~ "saraksts\".\n"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "Set the head of the list."
-#~ msgstr "Iestatīt saraksta galvu."
-
-#~ msgctxt "@option:check"
-#~ msgid "Show all pointers"
-#~ msgstr "Rādīt visus rādītājus"
-
-#~ msgid "There are cycles at node %1. Data will be lost by conversion."
-#~ msgstr "Pie mezgla %1 ir apļi. Dati pārveidošanas procesā tiks zaudēti."
-
-#~ msgctxt ""
-#~ "document that contains graphs or data structures as a visual "
-#~ "representation"
-#~ msgid "Document"
-#~ msgstr "Dokuments"
-
-#, fuzzy
-#~| msgctxt "Scripting API Description"
-#~| msgid ""
-#~| "\n"
-#~| "            Console is not a constructor. All properties and methods of "
-#~| "Console can be called by using Console as an object, without creating "
-#~| "it.\n"
-#~| "        "
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "Console is not a constructor. All properties and methods of Console can "
-#~ "be called by using Console as an object, without creating it."
-#~ msgstr ""
-#~ "\n"
-#~ "            Konsole nav konstruktors. Visas konsoles īpašības un metodes "
-#~ "var tikt izsauktas, izmantojot konsoli kā objektu, neizveidojot to.\n"
-#~ "        "
-
-#~ msgid "Group"
-#~ msgstr "Grupa"
-
-#~ msgid "Cannot open file %1."
-#~ msgstr "Neizdevās atvērt failu %1."
-
-#~ msgid "Invalid include directive: %1. Cannot find file in directive."
-#~ msgstr ""
-#~ "Neatļauta iekļaujamo direktīva: %1. Neizdevās atrast failu direktīvā."
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "Graphviz Graph File Backend"
-#~ msgstr "Graphviz grafu failu aizmugure"
-
-#~ msgid "Read and write Graphviz graph files."
-#~ msgstr "Lasa un raksta Graphviz grafu failus."
-
-#~ msgid "Import"
-#~ msgstr "Importēt"
-
-#~ msgid "No active graph in this document."
-#~ msgstr "Šajā dokumentā nav aktīva grafa."
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "GML File Backend"
-#~ msgstr "GML failu aizmugure"
-
-#~ msgid "Read and write Graph Markup Language (GML) files."
-#~ msgstr "Lasa un raksta Graph Markup Language (GML) failus."
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "KML File Backend"
-#~ msgstr "KML failu aizmugure"
-
-#~ msgid "Read and write Keyhole Markup Language (KML) files."
-#~ msgstr "Lasa un raksta Keyhole Markup Language (KML) failus."
-
-#~ msgid "*.kml|Keyhole Markup Language Format"
-#~ msgstr "*.kml|Keyhole Markup Language formāts"
-
-#~ msgid "Cannot open file %1: %2"
-#~ msgstr "Neizdevās atvērt failu %1: %2"
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "TGF File Backend"
-#~ msgstr "TGF failu aizmugure"
-
-#~ msgid "Read and write Trivial Graph Format (TGF) files."
-#~ msgstr "Lasa un raksta Trivial Graph Format (TGF) failus."
-
-#~ msgid "No data structure specified for output in this document."
-#~ msgstr "Izvadei šajā dokumentā nav norādīta datu struktūra."
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "PGF/TikZ Export File Backend"
-#~ msgstr "PGF/TikZ failu eksportēšanas aizmugure"
-
-#~ msgid "Export graph documents in PGF/TikZ format."
-#~ msgstr "Eksportēt grafu dokumentus PGF/TikZ formātā."
-
-#~ msgctxt "@title Displayed plugin name"
-#~ msgid "Rocs Graph File Backend"
-#~ msgstr "Rocs grafu failu aizmugure"
-
-#~ msgid "Read and write Rocs Graph Files"
-#~ msgstr "Lasa un raksta Rocs grafu failus"
-
-#~ msgid "Could not set pointer type: pointer type does not exist."
-#~ msgstr "Neizdevās iestatīt rādītāja tipu: rādītāja tips neeksistē."
-
-#, fuzzy
-#~| msgctxt "Scripting API Description"
-#~| msgid ""
-#~| "\n"
-#~| "A pointer connects two data elements and can itself hold information by "
-#~| "its properties.\n"
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "A pointer connects two data elements and can itself hold information by "
-#~ "its properties."
-#~ msgstr ""
-#~ "\n"
-#~ "Rādītājs savieno divus datu elementus, un var pats saturēt informāciju ar "
-#~ "tā īpašībām.\n"
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "Start of the connection."
-#~ msgstr "Savienojuma sākums."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "End of the connection"
-#~ msgstr "Savienojuma beigas."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid ""
-#~ "If true, the connection is directed. Otherwise is connection is "
-#~ "undirected."
-#~ msgstr ""
-#~ "Ja patiess, savienojums ir orientēts. Pretējā gadījumā savienojums ir "
-#~ "neorientēts."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "ID of the connection type."
-#~ msgstr "Savienojuma tipa ID."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "The width of the connection."
-#~ msgstr "Savienojuma platums."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "Remove this connection."
-#~ msgstr "Izņemt šo savienojumu."
-
-#~ msgctxt "Scripting API Description"
-#~ msgid "Remove an existing property from the connection."
-#~ msgstr "Noņemt esošu īpašību no savienojuma."
-
-#~ msgid "Rocs Console script"
-#~ msgstr "Rocs konsoles skripts"
-
-#~ msgid "Script Error: %1"
-#~ msgstr "Skripta kļūda: %1"
-
-#~ msgid "Script error in included file %1"
-#~ msgstr "Skripta kļūda iekļaujamā failā %1"
+msgstr "Dzēst elementu no ainas"

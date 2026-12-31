@@ -1,34 +1,32 @@
-# translation of rocs.po to Latvian
-# Copyright (C) YEAR This_file_is_part_of_KDE
-# This file is distributed under the same license as the PACKAGE package.
+# Latvian translation for rocs.
+# This file is distributed under the same license as the rocs package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 #
-# Einars Sprugis <einars8@gmail.com>, 2010, 2011, 2012, 2013.
-# Maris Nartiss <maris.kde@gmail.com>, 2013.
 msgid ""
 msgstr ""
 "Project-Id-Version: rocs\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:39+0000\n"
-"PO-Revision-Date: 2013-08-03 13:04+0300\n"
-"Last-Translator: Maris Nartiss <maris.kde@gmail.com>\n"
-"Language-Team: Latvian\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.11.4\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Einārs Sprūģis"
+msgstr "Rihards Priedītis, Einārs Sprūģis"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "einars8@gmail.com"
+msgstr "rprieditis@gmail.com, einars8@gmail.com"
 
 #: main.cpp:26
 #, kde-format
@@ -37,20 +35,16 @@ msgid "Rocs"
 msgstr "Rocs"
 
 #: main.cpp:29
-#, fuzzy, kde-format
-#| msgctxt "@title KAboutData: short program description"
-#| msgid "Graph Theory Tool"
+#, kde-format
 msgctxt "@title Short program description"
 msgid "Graph Theory Simulator"
-msgstr "Grafu teorijas rīks"
+msgstr "Grafu teorijas simulators"
 
 #: main.cpp:32
-#, fuzzy, kde-format
-#| msgctxt "@info:credit"
-#| msgid "(c) 2009-2013 Rocs Developers"
+#, kde-format
 msgctxt "@info:credit"
 msgid "(c) 2008-2016 Rocs Developers"
-msgstr "(c) 2009-2013 Rocs izstrādātāji"
+msgstr "(c) 2008–2016 Rocs izstrādātāji"
 
 #: main.cpp:33
 #, kde-format
@@ -62,7 +56,7 @@ msgstr "Andreas Cord-Landwehr"
 #, kde-format
 msgctxt "@info:credit Role"
 msgid "Maintainer"
-msgstr ""
+msgstr "Uzturētājs"
 
 #: main.cpp:37
 #, kde-format
@@ -74,7 +68,7 @@ msgstr "Tomaz Canabrava"
 #, kde-format
 msgctxt "@info:credit Role"
 msgid "Original Author"
-msgstr ""
+msgstr "Sākotnējais autors"
 
 #: main.cpp:41
 #, kde-format
@@ -89,10 +83,9 @@ msgid "Developer"
 msgstr "Izstrādātājs"
 
 #: main.cpp:58
-#, fuzzy, kde-format
-#| msgid "Project Journal"
+#, kde-format
 msgid "Project to open."
-msgstr "Projekta žurnāls"
+msgstr "Atveramais projekts."
 
 #: plugins/scriptapi/scriptapimanager.cpp:109
 #, kde-format
@@ -155,12 +148,10 @@ msgid "Script Engine API"
 msgstr "Skriptu dzinēja API"
 
 #: plugins/scriptapi/scriptapimanager.cpp:254
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Graph Document"
+#, kde-format
 msgctxt "@title"
 msgid "The Graph Document"
-msgstr "Jauns grafa dokuments"
+msgstr "Grafa dokuments"
 
 #: plugins/scriptapi/scriptapimanager.cpp:255
 #, kde-format
@@ -169,12 +160,10 @@ msgid "Objects"
 msgstr "Objekti"
 
 #: plugins/scriptapi/scriptapimanager.cpp:256
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Script Engine Components"
+#, kde-format
 msgctxt "@title"
 msgid "Script Engine Modules"
-msgstr "Skriptu dziņa komponentes"
+msgstr "Skriptu dzinēja moduļi"
 
 #: plugins/scriptapi/scriptapimodel.cpp:111
 #, kde-format
@@ -208,7 +197,7 @@ msgstr "Rādīt tekstu blakus ikonai"
 #: rocs.kcfg:49
 #, kde-format
 msgid "Path where include manager seek for includes."
-msgstr "Ceļš, kur iekļaujamo pārvaldnieks meklēs iekļaujamos."
+msgstr "Ceļš, kur iekļaušanas pārvaldnieks meklē iekļaujamās datnes."
 
 #. i18n: ectx: Menu (project)
 #: rocsui.rc:23
@@ -232,7 +221,7 @@ msgstr "Grafa dokuments"
 #: rocsui.rc:41
 #, kde-format
 msgid "Graph File"
-msgstr "Grafa fails"
+msgstr "Grafa datne"
 
 #. i18n: ectx: Menu (graph_selected)
 #: rocsui.rc:45
@@ -253,53 +242,47 @@ msgid "Tools"
 msgstr "Rīki"
 
 #: ui/codeeditorwidget.cpp:81
-#, fuzzy, kde-format
-#| msgid "Graph Document"
+#, kde-format
 msgctxt "@title"
 msgid "Code Document Name"
-msgstr "Grafa dokuments"
+msgstr "Koda dokumenta nosaukums"
 
 #: ui/codeeditorwidget.cpp:82
-#, fuzzy, kde-format
-#| msgid "Enter the name of your new script"
+#, kde-format
 msgid "Enter the name of your code document"
-msgstr "Ievadiet nosaukumu jaunajam skriptam"
+msgstr "Ievadiet koda dokumenta nosaukumu"
 
 #: ui/documenttypeswidget.cpp:29
-#, fuzzy, kde-format
-#| msgid "Element Types"
+#, kde-format
 msgctxt "@title"
 msgid "Node Types"
-msgstr "Elementu tipi"
+msgstr "Virsotņu tipi"
 
 #: ui/documenttypeswidget.cpp:31 ui/documenttypeswidget.cpp:47
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Return Type"
+#, kde-format
 msgid "Create Type"
-msgstr "Atgrieztais tips"
+msgstr "Izveidot tipu"
 
 #: ui/documenttypeswidget.cpp:45
-#, fuzzy, kde-format
-#| msgid "Element Types"
+#, kde-format
 msgctxt "@title"
 msgid "Edge Types"
-msgstr "Elementu tipi"
+msgstr "Šķautņu tipi"
 
 #: ui/documenttypeswidget.cpp:88 ui/documenttypeswidget.cpp:109
 #, kde-format
 msgid "unnamed"
-msgstr ""
+msgstr "nenosaukts"
 
 #: ui/edgetypesdelegate.cpp:57
 #, kde-format
 msgid "Direction of edges of edge type."
-msgstr ""
+msgstr "Šķautņu tipa šķautņu virziens."
 
 #: ui/edgetypesdelegate.cpp:61
 #, kde-format
 msgid "Unique ID of edge type."
-msgstr ""
+msgstr "Šķautņu tipa unikālais ID."
 
 #: ui/fileformatdialog.cpp:46
 #, kde-format
@@ -313,13 +296,13 @@ msgid ""
 "<p>The file <br /><strong>'%1'</strong><br /> already exists; if you do not "
 "want to overwrite it, change the file name to something else.</p>"
 msgstr ""
-"<p>Fails <br /><strong>'%1'</strong><br /> jau pastāv; ja nevēlaties to "
-"pārrakstīt, mainiet faila nosaukumu.</p>"
+"<p>Datne <br /><strong>„%1“</strong><br /> jau pastāv; ja nevēlaties to "
+"pārrakstīt, mainiet datnes nosaukumu.</p>"
 
 #: ui/fileformatdialog.cpp:69
 #, kde-format
 msgid "File Exists"
-msgstr "Fails pastāv"
+msgstr "Datne pastāv"
 
 #: ui/fileformatdialog.cpp:85
 #, kde-format
@@ -327,43 +310,41 @@ msgid ""
 "<p>Cannot resolve suffix of file <strong>'%1'</strong> to an available file "
 "backend. Aborting export.</p>"
 msgstr ""
+"<p>Datnes <strong>„%1“</strong> sufiksu nevar piesaistīt pieejamai datņu "
+"aizmugursistēmai. Eksports tiek pārtraukts.</p>"
 
 #: ui/fileformatdialog.cpp:96
 #, kde-format
 msgid "<p>Error occurred when writing file: <strong>'%1'</strong></p>"
-msgstr ""
+msgstr "<p>Rakstot datni, radās kļūda: <strong>„%1“</strong></p>"
 
 #: ui/fileformatdialog.cpp:114
 #, kde-format
 msgid "*|All files"
-msgstr "*|Visi faili"
+msgstr "*|Visas datnes"
 
 #: ui/fileformatdialog.cpp:116
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Import Graph File into Project"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Graph File into Project"
-msgstr "Importēt grafa failu projektā"
+msgstr "Importēt grafa datni projektā"
 
 #: ui/grapheditorwidget.cpp:79
-#, fuzzy, kde-format
-#| msgid "Graph Document"
+#, kde-format
 msgctxt "@title"
 msgid "Graph Document Name"
-msgstr "Grafa dokuments"
+msgstr "Grafa dokumenta nosaukums"
 
 #: ui/grapheditorwidget.cpp:80
-#, fuzzy, kde-format
-#| msgid "Enter the name of your new script"
+#, kde-format
 msgid "Enter the name of your graph document"
-msgstr "Ievadiet nosaukumu jaunajam skriptam"
+msgstr "Ievadiet grafa dokumenta nosaukumu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: ui/journalwidget.ui:17
 #, kde-format
 msgid "Project Journal"
-msgstr "Projekta žurnāls"
+msgstr "Projekta dienasgrāmata"
 
 #: ui/mainwindow.cpp:168
 #, kde-format
@@ -375,7 +356,7 @@ msgstr "Palaist"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Execute currently active script on active graph document."
-msgstr ""
+msgstr "Izpildīt pašlaik aktīvo skriptu aktīvajā grafa dokumentā."
 
 #: ui/mainwindow.cpp:170
 #, kde-format
@@ -387,7 +368,7 @@ msgstr "Apturēt"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop script execution."
-msgstr ""
+msgstr "Apturēt skripta izpildi."
 
 #: ui/mainwindow.cpp:203
 #, kde-format
@@ -419,12 +400,10 @@ msgid "Save Project"
 msgstr "Saglabāt projektu"
 
 #: ui/mainwindow.cpp:261
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open Project"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Project..."
-msgstr "Atvērt projektu"
+msgstr "Atvērt projektu..."
 
 #: ui/mainwindow.cpp:269
 #, kde-format
@@ -433,12 +412,10 @@ msgid "Recent Projects"
 msgstr "Nesenie projekti"
 
 #: ui/mainwindow.cpp:274
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Save Project as"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Project As..."
-msgstr "Saglabāt projektu kā"
+msgstr "Saglabāt projektu kā..."
 
 #: ui/mainwindow.cpp:275
 #, kde-format
@@ -447,77 +424,59 @@ msgid "New Graph Document"
 msgstr "Jauns grafa dokuments"
 
 #: ui/mainwindow.cpp:276
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "New Script File"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "New Script File..."
-msgstr "Jauns skripta fails"
+msgstr "Jauna skripta datne..."
 
 #: ui/mainwindow.cpp:277
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Import Graph"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Graph..."
-msgstr "Importēt grafu"
+msgstr "Importēt grafu..."
 
 #: ui/mainwindow.cpp:278
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Export Graph as"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export Graph As..."
-msgstr "Eksportēt grafu kā"
+msgstr "Eksportēt grafu kā..."
 
 #: ui/mainwindow.cpp:279
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Import Script"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Script..."
-msgstr "Importēt skriptu"
+msgstr "Importēt skriptu..."
 
 #: ui/mainwindow.cpp:280
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Export Script as"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export Script..."
-msgstr "Eksportēt skriptu kā"
+msgstr "Eksportēt skriptu..."
 
 #: ui/mainwindow.cpp:319
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Import Graph File into Project"
+#, kde-format
 msgctxt "@title:window"
 msgid "Import Script into Project"
-msgstr "Importēt grafa failu projektā"
+msgstr "Importēt skriptu projektā"
 
 #: ui/mainwindow.cpp:331
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Export Script as"
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Script"
-msgstr "Eksportēt skriptu kā"
+msgstr "Eksportēt skriptu"
 
 #: ui/mainwindow.cpp:331
 #, kde-format
 msgid "JavaScript (*.js)"
-msgstr ""
+msgstr "JavaScript (*.js)"
 
 #: ui/mainwindow.cpp:342
-#, fuzzy, kde-format
-#| msgctxt "caption text for temporary project"
-#| msgid "[ untitled ]"
+#, kde-format
 msgid "untitled"
-msgstr "[ nenosaukts ]"
+msgstr "bez nosaukuma"
 
 #: ui/mainwindow.cpp:365
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Save Project as"
+#, kde-format
 msgctxt "@title:window"
 msgid "Save Project As"
 msgstr "Saglabāt projektu kā"
@@ -525,32 +484,31 @@ msgstr "Saglabāt projektu kā"
 #: ui/mainwindow.cpp:365
 #, kde-format
 msgid "Rocs Projects (*.rocs)"
-msgstr ""
+msgstr "Rocs projekti (*.rocs)"
 
 #: ui/mainwindow.cpp:375
 #, kde-format
 msgctxt "@info"
 msgid ""
 "A file named \"%1\" already exists. Are you sure you want to overwrite it?"
-msgstr ""
+msgstr "Datne ar nosaukumu „%1“ jau pastāv. Vai tiešām vēlaties to pārrakstīt?"
 
 #: ui/mainwindow.cpp:376
-#, fuzzy, kde-format
-#| msgid "Overwrite"
+#, kde-format
 msgctxt "@title:window"
 msgid "Overwrite File?"
-msgstr "Pārrakstīt"
+msgstr "Pārrakstīt datni?"
 
 #: ui/mainwindow.cpp:399
 #, kde-format
 msgctxt "@title:window"
 msgid "Open Project Files"
-msgstr "Atvērt projektu failus"
+msgstr "Atvērt projekta datnes"
 
 #: ui/mainwindow.cpp:399
 #, kde-format
 msgid "Rocs projects (*.rocs)"
-msgstr ""
+msgstr "Rocs projekti (*.rocs)"
 
 #: ui/mainwindow.cpp:406
 #, kde-format
@@ -558,15 +516,13 @@ msgctxt "@info"
 msgid ""
 "The Rocs project could not be imported because the project file could not be "
 "parsed."
-msgstr ""
+msgstr "Rocs projektu nevarēja importēt, jo projekta datni nevarēja parsēt."
 
 #: ui/mainwindow.cpp:428
-#, fuzzy, kde-format
-#| msgctxt "caption text for temporary project"
-#| msgid "[ untitled ]"
+#, kde-format
 msgctxt "caption text for temporary project"
 msgid "[ untitled ]%1"
-msgstr "[ nenosaukts ]"
+msgstr "[ bez nosaukuma ]%1"
 
 #: ui/mainwindow.cpp:457
 #, kde-format
@@ -576,29 +532,27 @@ msgstr "SkriptaNosaukums"
 #: ui/mainwindow.cpp:457
 #, kde-format
 msgid "Enter the name of your new script"
-msgstr "Ievadiet nosaukumu jaunajam skriptam"
+msgstr "Ievadiet jaunā skripta nosaukumu"
 
 #: ui/mainwindow.cpp:466
-#, fuzzy, kde-format
-#| msgid "File Exists"
+#, kde-format
 msgid "File already exists."
-msgstr "Fails pastāv"
+msgstr "Datne jau pastāv."
 
 #: ui/mainwindow.cpp:488
 #, kde-format
 msgctxt "@info"
 msgid "Changes on your project are unsaved. Do you want to save your changes?"
-msgstr "Izmaiņas jūsu projektā nav saglabātas. Vai vēlaties izmaiņas saglabāt?"
+msgstr "Projektā ir nesaglabātas izmaiņas. Vai vēlaties saglabāt izmaiņas?"
 
 #: ui/nodetypesdelegate.cpp:60
 #, kde-format
 msgid "Unique ID of the node type."
-msgstr ""
+msgstr "Virsotņu tipa unikālais ID."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ui/scriptoutputwidget.ui:24
-#, fuzzy, kde-format
-#| msgid "Script Output:"
+#, kde-format
 msgid "Script output:"
 msgstr "Skripta izvade:"
 
@@ -629,238 +583,4 @@ msgstr "Sānu rīkjosla"
 #: ui/sidedockwidget.cpp:133
 #, kde-format
 msgid "Toggle '%1' view."
-msgstr "Pārslēgt '%1' skatu."
-
-#, fuzzy
-#~| msgctxt "@title:menu Debug execution"
-#~| msgid "Debug"
-#~ msgctxt "@action:intoolbar Open Debugger"
-#~ msgid "Debugger"
-#~ msgstr "Atkļūdot"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Save Project as"
-#~ msgstr "Saglabāt projektu kā"
-
-#~ msgid "about:blank"
-#~ msgstr "about:blank"
-
-#~ msgid "Overwrite"
-#~ msgstr "Pārrakstīt"
-
-#~ msgid "Main Toolbar"
-#~ msgstr "Galvenā rīkjosla"
-
-#~ msgid "Align Toolbar"
-#~ msgstr "Izlīdzināt rīkjoslu"
-
-#~ msgid "Rocs Handbook"
-#~ msgstr "Rocs rokasgrāmata"
-
-#~ msgid "http://docs.kde.org/stable/en/kdeedu/rocs/index.html"
-#~ msgstr "http://docs.kde.org/stable/en/kdeedu/rocs/index.html"
-
-#~ msgctxt "@title"
-#~ msgid "Handbook"
-#~ msgstr "Rokasgrāmata"
-
-#~ msgctxt "@title"
-#~ msgid "Data Structures"
-#~ msgstr "Datu struktūras"
-
-#~ msgctxt "@title Short program description"
-#~ msgid "Rocs - Data Structure Analysis"
-#~ msgstr "Rocs — datu struktūru analīze"
-
-#~ msgid "No Data Structure plugins found on your system. Exiting."
-#~ msgstr "Jūsu sistēmā netika atrasti datu struktūras spraudņi. Iziet."
-
-#~ msgid ""
-#~ "Rocs needs at least one data structure plugin to continue.\n"
-#~ "Try running kbuildsycoca4 from a console and after execute Rocs again."
-#~ msgstr ""
-#~ "Rocs nepieciešams vismaz viens datu struktūras spraudnis.\n"
-#~ "Mēģiniet konsolē palaist kbuildsycoca4 un pēc tam startēt Rocs vēlreiz."
-
-#~ msgid "Position where name and value of a node shall be shown."
-#~ msgstr "Vieta, kurā tiks rādīts virsotnes nosaukums un vērtība."
-
-#~ msgid "Position where name and value of an edge shall be shown."
-#~ msgstr "Vieta, kurā tiks rādīts šķautnes nosaukums un vērtība."
-
-#~ msgid ""
-#~ "Specifies whether execution button for debug execution shall be shown."
-#~ msgstr "Norāda, vai tiks rādīta poga atkļūdošanas izpildei."
-
-#~ msgid ""
-#~ "Specifies whether execution button for stepped execution shall be shown."
-#~ msgstr "Norāda, vai tiks rādīta poga soļos sadalītai izpildei."
-
-#~ msgid "Script File"
-#~ msgstr "Skripta fails"
-
-#~ msgid "Convert To"
-#~ msgstr "Pārveidot uz"
-
-#~ msgid "Settings"
-#~ msgstr "Iestatījumi"
-
-#~ msgid "Help"
-#~ msgstr "Palīdzība"
-
-#~ msgid ""
-#~ "A KDE Text Editor could not be found, \n"
-#~ " please, check your installation"
-#~ msgstr ""
-#~ "KDE teksta redaktors netika atrasts, \n"
-#~ " lūdzu, pārbaudiet jūsu instalāciju"
-
-#~ msgid "Display of Element Properties"
-#~ msgstr "Elementa attēlojuma īpašības"
-
-#~ msgid "Data Properties"
-#~ msgstr "Datu īpašības"
-
-#~ msgid "centered"
-#~ msgstr "centrēts"
-
-#~ msgid "below"
-#~ msgstr "zem"
-
-#~ msgid "above"
-#~ msgstr "virs"
-
-#~ msgid "Connection Properties"
-#~ msgstr "Savienojuma īpašības"
-
-#~ msgid "Execution Controls"
-#~ msgstr "Izpildes vadīklas"
-
-#~ msgid "Show Debug Execution"
-#~ msgstr "Rādīt atkļūdošanas izpildi"
-
-#~ msgid "Show One Step Execution"
-#~ msgstr "Rādīt viena soļa izpildi"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Properties"
-#~ msgstr "Īpašības"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Set visibility of pointers"
-#~ msgstr "Iestatīt rādītāju redzamību"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Export graphs to file"
-#~ msgstr "Eksportēt grafus failā"
-
-#~ msgid "Loaded Plugins"
-#~ msgstr "Ielādētie spraudņi"
-
-#~ msgid "Graph File Plugins loaded for %1"
-#~ msgstr "Grafa faila spraudņi ielādēti priekš %1"
-
-#~ msgid "*.js|Script files"
-#~ msgstr "*.js|Skriptu faili"
-
-#~ msgid "Rocs Script Files"
-#~ msgstr "Rocs skriptu faili"
-
-#~ msgid "Add your description here."
-#~ msgstr "Pievienojiet savu aprakstu šeit."
-
-#~ msgctxt "@action:intoolbar Script Execution"
-#~ msgid "One Step"
-#~ msgstr "Viens solis"
-
-#~ msgctxt "@action:inmenu Debug execution"
-#~ msgid "Debug run"
-#~ msgstr "Atkļūdošanas palaišana"
-
-#~ msgctxt "@action:inmenu Debug execution"
-#~ msgid "Interrupt at first line"
-#~ msgstr "Pārtraukums pirmajā rindā"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Download Examples"
-#~ msgstr "Lejupielādēt piemērus"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Upload project"
-#~ msgstr "Augšuplādēt projektu"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Possible Includes"
-#~ msgstr "Iespējamie iekļaujamie"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Loaded Plugins"
-#~ msgstr "Ielādētie spraudņi"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Configure Code Editor..."
-#~ msgstr "Konfigurēt koda redaktoru..."
-
-#~ msgctxt "@title:tab"
-#~ msgid "Include Manager"
-#~ msgstr "Iekļaujamo pārvaldnieks"
-
-#~ msgctxt "@title:tab"
-#~ msgid "Default Settings"
-#~ msgstr "Noklusētie iestatījumi"
-
-#~ msgctxt "@title:window"
-#~ msgid "Add Existing Script File to Project"
-#~ msgstr "Pievienot projektam esošu skriptu failu"
-
-#~ msgctxt "@info"
-#~ msgid "This does not seem to be a graph file."
-#~ msgstr "Šis, šķiet, nav grafu fails."
-
-#~ msgctxt "@title:window"
-#~ msgid "Invalid File"
-#~ msgstr "Nederīgs fails"
-
-#~ msgid ""
-#~ "*.rocs|Rocs project files\n"
-#~ "*.rocsz|Compressed Rocs project files\n"
-#~ "*|All files"
-#~ msgstr ""
-#~ "*.graph|Rocs projektu faili\n"
-#~ "*.rocsz|Kompresēti Rocs projektu faili\n"
-#~ "*|Visi faili"
-
-#~ msgctxt "@title:window"
-#~ msgid "Save Project"
-#~ msgstr "Saglabāt projektu"
-
-#~ msgid ""
-#~ "*rocs *.rocsz|All Rocs files\n"
-#~ "*.rocs|Rocs project files\n"
-#~ "*.rocsz|Compressed Rocs project files\n"
-#~ "*|All files"
-#~ msgstr ""
-#~ "*rocs *.rocsz|Visi Rocs faili\n"
-#~ "*.rocs|Rocs projektu faili \n"
-#~ "*.rocsz|Kompresēti Rocs projektu faili\n"
-#~ "*|Visi faili"
-
-#~ msgid ""
-#~ "*.graph|Rocs graph documents\n"
-#~ "*|All files"
-#~ msgstr ""
-#~ "*.graph|Rocs grafu dokumenti\n"
-#~ "*|Visi faili"
-
-#~ msgctxt "@title:window"
-#~ msgid "Save Graph Document"
-#~ msgstr "Saglabāt grafu dokumentu"
-
-#~ msgid "Graph name"
-#~ msgstr "Grafa nosaukums"
-
-#~ msgid "Enter the name of the Graph"
-#~ msgstr "Ievadiet nosaukumu grafam"
-
-#~ msgid "Possible Includes for Script Engine"
-#~ msgstr "Iespējamie iekļaujamie skriptu dzinējam"
+msgstr "Pārslēgt skatu „%1“."

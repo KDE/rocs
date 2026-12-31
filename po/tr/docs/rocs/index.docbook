@@ -1,0 +1,822 @@
+<?xml version="1.0" ?>
+<!DOCTYPE book PUBLIC "-//KDE//DTD DocBook XML V4.5-Based Variant V1.1//EN" "dtd/kdedbx45.dtd" [
+  <!ENTITY % addindex "IGNORE">
+  <!ENTITY % Turkish "INCLUDE">
+
+]>
+<book id="rocs" lang="&language;">
+
+<bookinfo>
+<title
+>&rocs; El Kitabı</title>
+<authorgroup>
+<author
+><personname
+> <firstname
+>Tomaz</firstname
+> <surname
+>Canabrava</surname
+> </personname
+> <email
+>tomaz.canabrava@gmail.com</email
+> </author>
+<author
+><personname
+> <firstname
+>Andreas</firstname
+> <surname
+>Cord-Landwehr</surname
+> </personname
+> <email
+>cordlandwehr@kde.org</email
+> </author>
+
+<othercredit role="translator"
+><firstname
+>Emir</firstname
+><surname
+>SARI</surname
+><affiliation
+><address
+><email
+>emir_sari@icloud.com</email
+></address
+></affiliation
+><contrib
+>Çeviri</contrib
+></othercredit
+> 
+</authorgroup>
+
+<date
+>2021‒10‒23</date>
+<releaseinfo
+>KDE Gear 21.08</releaseinfo>
+
+<legalnotice
+>&FDLNotice;</legalnotice>
+
+<abstract>
+<para
+>&rocs;, bir grafik kuramı aracıdır. </para>
+</abstract>
+
+<keywordset>
+<keyword
+>KDE</keyword>
+<keyword
+>kde eğitim</keyword>
+<keyword
+>matematik</keyword>
+<keyword
+>matematik</keyword>
+<keyword
+>grafikler</keyword>
+<keyword
+>düğüm</keyword>
+<keyword
+>kenar</keyword>
+<keyword
+>Rocs</keyword>
+</keywordset>
+
+</bookinfo>
+
+<chapter id="introduction">
+<title
+>Giriş</title>
+<para
+>Bu bölüm, temel özelliklere ve tipik iş akışlarına genel bir bakış sunar. En önemli bölümler <xref linkend="introduction-nutshell"/> ve <xref linkend="scripting"/> bölümleridir; bunlar birlikte her yeni kullanıcının &rocs; uygulamasını doğrudan kullanmaya başlamasını sağlamalıdır. </para>
+
+<sect1 id="introduction-goals">
+<title
+>Amaçlar, Hedef Kitle ve İş Akışları</title>
+<para
+>&rocs;, grafik algoritmaları tasarlamak ve incelemekle ilgilenen herkes için bir Grafik Kuramı Aracı’dır. Bunlar özellikle şunlardır:</para>
+<itemizedlist>
+    <listitem
+><para
+>öğrencilerine algoritmaları göstermek isteyen öğretim görevlileri,</para
+></listitem>
+    <listitem
+><para
+>algoritmalarının nasıl çalıştığını görmek isteyen öğrenciler ve araştırmacılar ve</para
+></listitem>
+    <listitem
+><para
+>veri yapıları ve algoritmalarla ilgilenen herkes.</para
+></listitem>
+</itemizedlist>
+<para
+>&rocs;, tümü için grafik oluşturmaya yönelik kullanımı kolay bir grafiksel düzenleyici, algoritmaları yürütmek için güçlü bir betik işletkesi ve benzetimler, deneyler ve grafik dışa aktarma için birkaç yardımcı araç sağlar. &rocs; uygulamasını kullanmanın tipik yolu, elle (&ie; düğümleri ve kenarları beyaz tahtaya sürükleyerek) veya grafik üreteçlerinden birini kullanarak bir grafik oluşturmaktır. Ardından oluşturulan grafik üzerinde grafik algoritmaları gerçeklenebilir ve yürütülebilir; algoritmanın yaptığı tüm değişiklikler grafik düzenleyicisinde anında görünür. </para>
+
+<screenshot>
+  <screeninfo
+>&rocs; ekran görüntüsü.</screeninfo>
+  <mediaobject>
+    <imageobject
+><imagedata fileref="rocs-screenshot.png" format="PNG"/></imageobject>
+    <textobject
+><phrase
+>&rocs; ekran görüntüsü.</phrase
+></textobject>
+  </mediaobject>
+</screenshot>
+</sect1>
+
+<sect1 id="introduction-nutshell">
+<title
+>Kısaca &rocs;</title>
+<para
+>Her &rocs; oturumu bir projedir: &rocs; açıldığında boş bir proje oluşturulur, bir proje yüklendiğinde ise geçerli proje o olur. Bir proje; <emphasis
+>grafik belgelerinden</emphasis
+>, <emphasis
+>betiklerden/algoritmalardan</emphasis
+> ve bir <emphasis
+>günlükten</emphasis
+> oluşur. </para>
+
+<sect2>
+<title
+>Grafik Belgeleri</title>
+<para
+>Bir grafik belgesi, grafik düzenleyicisindeki bir beyaz tahtanın içeriğini temsil eder. Kullanıcı tanımlı düğüm ve kenar türleri, bunların özellikleri ve önceden oluşturulmuş düğümler ve kenarlar hakkında bilgi içerir. Yani &rocs;, bir grafik belgesindeki tüm düğüm ve kenarların kümesini (bağlantılı olması gerekmeyen) bir grafik olarak anlar. Bir grafik belgesine ait her şeye betik işletkesinden, <userinput
+><command
+>Document</command
+></userinput
+> genel nesnesi aracılığıyla erişilebilir. </para>
+</sect2>
+
+<sect2>
+<title
+>Kenar Türleri</title>
+<para
+>Bazı senaryolarda grafikler, farklı biçimde işlenmesi ve görüntülenmesi gereken farklı türde kenarlardan oluşur (&eg; yönsüz bir grafik ile enine arama algoritmasıyla hesaplanan ağaç kenarları). Bunun için varsayılan kenar türünün yanı sıra istediğiniz kadar başka kenar türü tanımlayabilirsiniz. Her kenar türünün kendi görsel gösterimi ve devingen özellikleri vardır ve yönsüz veya yönlü olarak ayarlanabilir. Betik arayüzü, yalnızca belirli türdeki kenarlara erişmek için kolaylık yöntemleri sağlar. </para>
+</sect2>
+
+<sect2>
+<title
+>Düğüm Türleri</title>
+<para
+>Kenar türlerine benzer biçimde, bir grafiğin farklı düğüm türlerini tanımlayabilirsiniz (&eg; bazı düğümlere özel görevler vermek için). Her düğüm türünün kendi görsel gösterimi ve devingen özellikleri vardır. </para>
+</sect2>
+
+<sect2>
+<title
+>Özellikler</title>
+<para
+>Her öge (düğüm veya kenar) özelliklere sahip olabilir. Bu özellikler, ilgili düğüm veya kenar türünde ayarlanmalıdır. Özellikler, adlarıyla tanımlanır ve erişilir; herhangi bir değer içerebilir. Yeni özellik oluşturmak veya var olanları değiştirmek için <guilabel
+>Öge Türleri</guilabel
+> kenar çubuğunu kullanın ve özellik iletişim kutusunu açmak için <inlinemediaobject
+><imageobject
+><imagedata fileref="document-properties.png" format="PNG"/> </imageobject
+></inlinemediaobject
+><guibutton
+>Özellikler</guibutton
+> düğmesini kullanın. </para>
+<para
+>Kayıtlı özelliklere erişmek ve değerlerini değiştirmek için betik işletkesini de kullanabilirsiniz. Aşağıdaki örnekte <quote
+>weight</quote
+> özelliğinin varsayılan düğüm türü için kayıtlı olduğunu varsayıyoruz. <programlisting
+>var nodes = Document.nodes()
+for (var i = 0; i &lt; nodes.length; ++i){
+    nodes[i].weight = i;
+}
+for (var i = 0; i &lt; nodes.length; ++i){
+    Console.log("weight of node " + i + ": " + nodes[i].weight);
+}
+</programlisting>
+</para>
+</sect2>
+</sect1>
+
+<sect1 id="introduction-tutorial">
+<title
+>Öğretici</title>
+<para
+>Bu bölümde, &rocs; uygulamasının en önemli işlevlerinden bazılarını keşfetmek için örnek bir proje oluşturmak istiyoruz. Amaç, <emphasis
+>en küçük köşe örtüsü</emphasis
+> problemi için basit bir 2-yaklaşık algoritmayı gösteren bir grafik ve bir betik oluşturmaktır. En küçük köşe örtüsü problemi, her grafik kenarının C içindeki en az bir düğüme bağlı olduğu, en küçük boyutlu C grafik düğümleri alt kümesini bulma problemidir. Bu problemin NP-zor olduğu bilinir ve biz, verilen grafikte bir eşleme hesaplayarak 2 çarpanlı bir yaklaşımın nasıl bulunacağını göstermek istiyoruz. </para>
+<para
+>Amacımız, eşleme ile en küçük köşe örtüsü arasındaki ilişkiyi görselleştirmektir. Bunun için biri eşleme kenarlarını, diğeri <quote
+>sıradan</quote
+> kenarları görüntüleyecek iki kenar türü ve C içindeki düğümleri C içinde olmayanlardan ayırt etmek için iki düğüm türü belirtmek istiyoruz. </para>
+
+<sect2>
+<title
+>Grafiği Üretme</title>
+<para
+>Grafiği oluşturmak için &rocs; uygulamasının sağladığı varsayılan bir grafik üretecini kullanırız. Bu, ana menüde <menuchoice
+><guimenu
+>Grafik Belgesi</guimenu
+> <guisubmenu
+>Araçlar</guisubmenu
+> <guimenuitem
+>Grafik Oluştur</guimenuitem
+></menuchoice
+> konumunda bulunabilir. Orada 30 düğümlü, 90 kenarlı ve tohumu 1 olan bir <guilabel
+>Rastgele grafik</guilabel
+> seçeriz (tohum, rastgele grafik üretecinin başlangıç tohumudur; aynı tohumu birden çok kez kullanmak aynı ve yeniden üretilebilir grafikler verir). </para>
+</sect2>
+
+<sect2>
+<title
+>Öge Türlerini Oluşturma</title>
+<para
+><guilabel
+>Öge Türleri</guilabel
+> bölümünü kullanarak ikinci bir düğüm türü ve ikinci bir kenar türü oluştururuz. Her iki yeni tür için ilgili <inlinemediaobject
+><imageobject
+><imagedata fileref="document-properties.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guibutton
+>Özellikler</guibutton
+> düğmelerini kullanarak özellikler iletişim kutusunu açar ve kimlikleri <literal
+>2</literal
+> olarak ayarlarız. Ayrıca bu iki yeni türdeki ögelerin renklerini (varsayılan türlerden ayırt etmek için) değiştiririz. Son olarak tüm kenar türlerini çift yönlü, varsayılan türlerin kimliklerini ise <literal
+>1</literal
+> olarak ayarlarız. </para>
+</sect2>
+
+<sect2>
+<title
+>Algoritma</title>
+<para
+>Son olarak yaklaşım algoritmasını gerçeklememiz gerekir. Bunun için şu gerçeklemeyi kullanırız: </para>
+<programlisting
+>for (var i=0; i &lt; Document.nodes.length; i++) {
+    Document.nodes[i].type = 1;
+}
+for (var i=0; i &lt; Document.edges.length; i++) {
+    Document.edges[i].type = 1;
+}
+
+var E = Document.edges(); // set of unprocessed edges
+var C = new Array();      // matching edges
+while (E.length 
+> 0) {
+    var e = E[0];         // we take first edge e={u,v}
+    var u = e.from();
+    var v = e.to();
+    e.type = 2;           // set edge to be a matching edge
+    E.shift();            // remove e (i.e., E[0]) from edge list
+    C.push(u);            // add u to C
+    C.push(v);            // add v to C
+
+    // mark u,v as nodes in C
+    u.type = 2;
+    v.type = 2;
+
+    // remove from E all edges incident to u or v
+    var adjacent = u.edges();
+    for (var i=0; i &lt; adjacent.length; i++) {
+        var index = E.indexOf(adjacent[i]); // find the index
+        if (index != -1) {
+            E.splice(index, 1); // remove it if really found
+        }
+    }
+    var adjacent = v.edges();
+    for (var i=0; i &lt; adjacent.length; i++) {
+        var index = E.indexOf(adjacent[i]); // find the index
+        if (index != -1) {
+            E.splice(index, 1); // remove it if really found
+        }
+    }
+}
+Console.log("Vertex Cover contains " + C.length + " nodes.");
+</programlisting>
+</sect2>
+
+<sect2>
+<title
+>Algoritmayı Yürütme</title>
+<para
+>Algoritma, betik denetimi panelindeki <inlinemediaobject
+><imageobject
+><imagedata fileref="media-playback-start.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guibutton
+>Çalıştır</guibutton
+> düğmesiyle yürütülebilir. </para>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="user-interface">
+<title
+>&rocs; Kullanıcı Arayüzü</title>
+
+<sect1 id="user-interface-all">
+<title
+>Kullanıcı Arayüzünün Ana Ögeleri</title>
+<para
+>Kullanıcı arayüzü, aşağıdaki ekran görüntüsünde gösterildiği gibi birkaç mantıksal bölüme ayrılmıştır. </para>
+
+<screenshot>
+  <screeninfo
+>&rocs; arayüzünün &GUI; ögeleri.</screeninfo>
+  <mediaobject>
+    <imageobject
+><imagedata fileref="rocs-interfaces.png" format="PNG"/></imageobject>
+    <textobject
+><phrase
+>&rocs; arayüzünün &GUI; ögeleri.</phrase
+></textobject>
+  </mediaobject>
+</screenshot>
+
+<variablelist>
+  <varlistentry>
+    <term
+>Grafik Düzenleyicisi</term>
+    <listitem
+><para
+>Düzenleyici, düğümlerin ve kenarların yerleştirilebileceği bir beyaz tahta sağlar. Ögelerinden herhangi birine çift tıklamak, ilgili özellik menüsünü açar. Grafik oluşturmak ve değiştirmek için <emphasis
+>Kenar Çubuğu Sekmeleri</emphasis
+>’ndeki araçları kullanabilirsiniz.</para>
+    <para
+>Kullanılabilir araçlar:</para>
+      <itemizedlist>
+        <listitem
+><para
+>Kutunun sol üstünde şu eylem simgelerini bulursunuz. Bir eyleme tıklamak, fare imlecinizin o eylemi grafik düzenleyicisinin beyaz tahtasında uygulayacağı anlamına gelir:</para>
+          <itemizedlist>
+            <listitem
+><para
+><inlinemediaobject
+><imageobject
+><imagedata fileref="sc-actions-rocsselect.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guiicon
+>Seç ve Taşı</guiicon
+>: Ögeleri seçmek için beyaz tahtada boş bir alana tıklayıp fareyi basılı tutun ve seçilecek veri ögelerini ve/veya kenarları içeren bir dikdörtgen çizin ya da seçili olmayan bir ögeyi seçmek için doğrudan ona tıklayın. Seçili bir ögeye veya seçili ögeler kümesine tıklayıp fareyi basılı tutarak hareket ettirirseniz bu ögeleri taşıyabilirsiniz. Seçili ögeleri ok düğmeleriyle de taşıyabilirsiniz.</para
+></listitem>
+
+            <listitem
+><para
+><inlinemediaobject
+><imageobject
+><imagedata fileref="sc-actions-rocsnode.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guiicon
+>Düğüm Ekle</guiicon
+>: Şu anda seçili veri yapısına ait yeni bir veri ögesi oluşturmak için grafik düzenleyicisinin beyaz tahtasında herhangi bir konuma tıklayın. Fare imlecini düğme üzerinde basılı tuttuğunuzda, yeni oluşturulan veri ögelerinin veri türünün seçilebileceği bir menü açılır (yalnızca farklı veri türleri varsa).</para
+></listitem>
+
+            <listitem
+><para
+><inlinemediaobject
+><imageobject
+><imagedata fileref="sc-actions-rocsedge.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guiicon
+>Kenar Oluştur</guiicon
+>: Bir veri ögesine tıklayın, fareyi basılı tutun ve kenarın göstereceği başka bir veri ögesine bir çizgi çizin. Bu eylem yalnızca geçerli grafik bu kenarın eklenmesine izin veriyorsa başarılı olur (&eg; yönsüz bir grafikte iki veri ögesi arasına birden çok kenar ekleyemezsiniz). Fare imlecini düğme üzerinde basılı tuttuğunuzda, yeni oluşturulan kenarların kenar türünün seçilebileceği bir menü açılır (yalnızca farklı kenar türleri varsa).</para
+></listitem>
+
+            <listitem
+><para
+><inlinemediaobject
+><imageobject
+><imagedata fileref="sc-actions-rocsdelete.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guiicon
+>Ögeyi Sil</guiicon
+>: Silmek için bir ögeye tıklayın. Bir düğümü silerseniz ona komşu tüm kenarlar da silinir.</para
+></listitem>
+          </itemizedlist>
+        </listitem>
+      </itemizedlist>
+    </listitem>
+  </varlistentry>
+  <varlistentry>
+    <term
+>Kenar Çubuğu</term>
+    <listitem
+><para
+>Sağda, iş akışınız için birkaç araç sağlayan kenar çubuğunu bulabilirsiniz:</para>
+      <itemizedlist>
+        <listitem
+><para
+><guilabel
+>Öge Türleri</guilabel
+>: Bu araç takımı, kullanılabilir kenar ve düğüm türlerine doğrudan erişmenizi sağlar.</para
+></listitem>
+
+        <listitem
+><para
+><guilabel
+>Günlük</guilabel
+>: Her projenin, &eg; görevleri, sonuçları veya gözlemleri not almak için kullanılabilen kendi günlüğü vardır.</para
+></listitem>
+
+        <listitem
+><para
+><guilabel
+>Betik API’si</guilabel
+>: Betik belgelerine doğrudan erişmek için bu araç takımını açabilirsiniz.</para
+></listitem>
+      </itemizedlist>
+    </listitem>
+  </varlistentry>
+  <varlistentry>
+    <term
+>Betik Düzenleyicisi</term>
+    <listitem
+><para
+>Bu metin düzenleyicisinde, <xref linkend="scripting"/> bölümünde ayrıntılı açıklandığı gibi algoritmalar yazabilirsiniz. Birkaç sekme kullanarak birkaç betik belgesi üzerinde aynı anda çalışabilirsiniz.</para
+></listitem>
+  </varlistentry>
+  <varlistentry>
+    <term
+>Betik çıktısı:</term>
+    <listitem
+><para
+>Bu metin alanı, araç takımının üstündeki ayara bağlı olarak hata ayıklama bilgilerini veya algoritmanızın betik çıktısını gösterir. Betik bir hata verirse kendiliğinden hata ayıklama çıktısı gösterilir.</para
+></listitem>
+  </varlistentry>
+  <varlistentry>
+    <term
+>Denetimler</term>
+    <listitem
+><para
+>Betikleri yürütme denetimlerini burada bulabilirsiniz. <inlinemediaobject
+><imageobject
+><imagedata fileref="media-playback-start.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guibutton
+>Çalıştır</guibutton
+> düğmesine basarak betik düzenleyicisinde o anda açık olan betiği yürütebilirsiniz. Betik yürütülürken <inlinemediaobject
+><imageobject
+><imagedata fileref="process-stop.png" format="PNG"/></imageobject
+></inlinemediaobject
+><guibutton
+>Durdur</guibutton
+> düğmesine basarak yürütmeyi durdurabilirsiniz.</para
+></listitem>
+  </varlistentry>
+</variablelist>
+</sect1>
+
+<!--FIXME nop alignment action any more?-->
+</chapter>
+
+<chapter id="scripting">
+<title
+>Betik yazma</title>
+<sect1>
+    <title
+>&rocs; İçinde Algoritma Yürütme</title>
+<para
+>&rocs;, içeride QtScript &javascript; işletkesini kullanır. Bu, gerçeklediğiniz tüm algoritmaların &javascript; kullanması gerektiği anlamına gelir. Aşağıda, bir grafik belgesinin ögelerine betik işletkesinden nasıl erişileceğini ve bunların nasıl değiştirileceğini açıklıyoruz. Betik işletkesinin yaptığı değişikliklerin grafik düzenleyicisi ögelerinin özelliklerine doğrudan yansıdığını unutmamak önemlidir. </para>
+
+<sect2>
+<title
+>Betik Yürütmeyi Denetleme</title>
+<para
+>Algoritmalarınız için farklı yürütme kipleri vardır: </para>
+<itemizedlist>
+    <listitem
+><para>
+        <inlinemediaobject
+><imageobject>
+        <imagedata fileref="media-playback-start.png" format="PNG"/></imageobject
+></inlinemediaobject
+> <guibutton
+>Çalıştır</guibutton
+>: Betiği bitene kadar yürütür.</para
+></listitem>
+    <listitem
+><para>
+        <inlinemediaobject
+><imageobject>
+        <imagedata fileref="process-stop.png" format="PNG"/></imageobject
+></inlinemediaobject
+> <guibutton
+>Durdur</guibutton
+>: Betiğin yürütülmesini durdurur (yalnızca bir betik yürütülürken kullanılabilir).</para
+></listitem>
+</itemizedlist>
+</sect2>
+
+<sect2>
+<title
+>Betik Çıktısı</title>
+<para
+>Bir algoritma yürütülürken hata ayıklama ve program çıktısı <emphasis
+>Hata Ayıklama &amp; Betik Çıktısı</emphasis
+> alanında görüntülenir. Betik işletkesi betiğinizde bir söz dizimi hatası algılarsa hata, hata ayıklama iletisi olarak da görüntülenir. Tüm program iletilerinin hata ayıklama çıktısında da (kalın metin olarak) görüntülendiğini unutmayın. </para>
+<para
+>Betik çıktısında görüntülenen metni şu işlevlerle denetleyebilirsiniz: </para>
+<programlisting
+>Console.log(string message);            // displays the message as script output
+    Console.debug(string message);          // displays the message as debug output
+    Console.error(string message);          // displays the message as error output
+</programlisting>
+</sect2>
+
+<sect2>
+<title
+>Betik İşletkesi API’si</title>
+<para
+>&rocs; uygulamasının farklı bölümlerinin her biri, betik işletkesinden erişilebilen durağan bir öge sağlar. Bunlar şunlardır: <itemizedlist
+> <listitem
+><para
+>grafik belgesi için <userinput
+><command
+>Document</command
+></userinput
+></para
+></listitem
+> <listitem
+><para
+>konsol günlük çıktısı için <userinput
+><command
+>Console</command
+></userinput
+></para
+></listitem
+> </itemizedlist
+> API’nin ayrıntılı kullanımı ve yöntem başvurusu için lütfen &rocs; kenar çubuğundaki satır içi yardıma bakın. </para>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="import-export">
+<title
+>İçe ve Dışa Aktarma</title>
+<sect1 id="import-export-projects">
+    <title
+>&rocs; Projelerini Paylaşma</title>
+    <para
+>&rocs; projeleri, arşivlenmiş <literal role="extension"
+>.tar.gz</literal
+> dosyaları olarak içe ve dışa aktarılabilir. Bu arşivler proje alışverişi için kullanılabilir. İçe ve dışa aktarma, sırasıyla <menuchoice
+><guimenu
+>Grafik Belgesi</guimenu
+> <guimenuitem
+>Grafik İçe Aktar…</guimenuitem
+></menuchoice
+> ve <menuchoice
+><guimenu
+>Grafik Belgesi</guimenu
+> <guimenuitem
+>Grafiği Farklı Dışa Aktar…</guimenuitem
+></menuchoice
+> menü ögeleriyle yapılabilir. </para>
+
+<sect2 id="import-export-graphs">
+    <title
+>Grafik Belgelerini İçe ve Dışa Aktarma</title>
+    <para
+>&rocs; şu anda şu dosya biçimlerini içe ve dışa aktarmayı destekler:</para>
+    <itemizedlist>
+        <listitem
+><para
+>Graphviz dosyaları olarak da bilinen &DOT; dosyaları</para
+></listitem>
+        <listitem
+><para
+><acronym
+>GML</acronym
+> dosyaları</para
+></listitem>
+        <listitem
+><para
+>Önemsiz Grafik Biçimi dosyaları</para
+></listitem>
+        <listitem
+><para
+>Keyhole İşaretleme Dili Biçimi</para
+></listitem>
+    </itemizedlist>
+
+<sect3 id="format-specification-tgf">
+<title
+>Önemsiz Grafik Dosyası Biçimi</title>
+<para
+><emphasis
+>Önemsiz Grafik Biçimi</emphasis
+> (<acronym
+>TGF</acronym
+>), grafikleri tanımlamak için metin tabanlı basit bir dosya biçimidir. Bir <acronym
+>TGF</acronym
+> dosyası, düğüm kimliklerini etiketlerle eşleyen düğüm tanımları listesinden ve ardından gelen kenarlar listesinden oluşur. Bu biçimde her düğüm için yalnızca bir etiket, her kenar için yalnızca bir değer olabilir. &rocs;, içe aktarılan grafikleri yönsüz grafik olarak yorumlar. Bağlantılar çift yönlüyse dışa aktarılan grafikler her bağlantı için iki kenar içerir. </para>
+
+<sect4>
+<title
+>Biçim Belirtimi</title>
+    <itemizedlist>
+        <listitem
+><para
+>Dosya, bir düğümler listesiyle (her satırda bir düğüm) başlar, ardından yalnızca <quote
+>#</quote
+> karakterini içeren bir satır, sonra da bir kenarlar listesi (her satırda bir kenar) gelir.</para
+></listitem>
+        <listitem
+><para
+>Bir düğüm; bir tam sayıdan (tanımlayıcı), ardından gelen bir boşluktan ve herhangi bir dizgeden oluşur.</para
+></listitem>
+        <listitem
+><para
+>Bir kenar; boşlukla ayrılmış iki tam sayıdan (tanımlayıcılar), ardından gelen bir boşluktan ve herhangi bir dizgeden oluşur. Yönlü kenarın ilk tanımlayıcıdan ikinci tanımlayıcıya gittiği varsayılır.</para
+></listitem>
+    </itemizedlist>
+</sect4>
+<sect4>
+<title
+>Örnek</title>
+<programlisting
+>1 başlangıç düğümü
+2 verici
+3 alıcı
+#
+1 2 mavi
+2 1 kırmızı
+2 3 yeşil
+</programlisting>
+</sect4>
+</sect3>
+
+<sect3 id="format-specification-dot">
+<title
+>&DOT; Dili/Graphviz Grafik Dosyası Biçimi</title>
+<para
+>&DOT; dili, hem grafiklerin insanlar tarafından kolayca okunabilir bir gösterimini hem de grafik yerleşim programları tarafından verimli işlenmesini sağlayan bir düz metin grafik tanımlama dilidir. &DOT;, Graphviz grafik görselleştirme takımının varsayılan dosya biçimidir, ancak diğer grafik araçları tarafından da yaygın olarak kullanılır. &DOT; için olağan dosya uzantıları <literal role="extension"
+>.gv</literal
+> ve <literal role="extension"
+>.dot</literal
+> biçimindedir. </para>
+
+<sect4>
+<title
+>Desteklenmeyen Özellikler</title>
+<para
+>&rocs;, &DOT; dili belirtimine<footnote
+><para
+>https://graphviz.org/doc/info/lang.html</para
+></footnote
+> göre tanımlanmış bir grafik içeren her grafik dosyasını ayrıştırabilir. Aşağıdaki istisnalar dışında dil özelliklerinin desteği tamdır: </para>
+    <itemizedlist>
+        <listitem
+><para
+>subgraph: &rocs; içinde alt grafik kavramı olmadığından alt grafikler yalnızca bir veri ögeleri ve bağlantılar kümesi olarak içe aktarılır. Özellikle, alt grafiklere giden veya alt grafiklerden gelen bağlantılar içe aktarılmaz.</para
+></listitem>
+        <listitem
+><para
+>&HTML; ve &XML; öznitelikleri: &HTML; veya &XML; söz dizimi içeren öznitelikler (etiketler gibi) değiştirilmeden okunur. Özellikle, bu özniteliklerden yazı tipi ve biçem ayarları okunmaz.</para
+></listitem>
+    </itemizedlist>
+</sect4>
+<sect4>
+<title
+>Örnek</title>
+<programlisting
+>digraph myGraph {
+    a -> b -> c;
+    b -> d;
+}
+</programlisting>
+</sect4>
+</sect3>
+</sect2>
+</sect1>
+</chapter>
+
+<chapter id="graph-layout">
+    <title
+>Grafik Yerleşimi</title>
+
+    <sect1>
+        <title
+>&rocs; İçinde Grafikleri Kendiliğinden Yerleştirme</title>
+        <para
+>&rocs;, grafikleri kendiliğinden yerleştirebilir. &rocs; grafik yerleşimi aracı, ana menüde <menuchoice
+><guimenu
+>Grafik Belgesi</guimenu
+> <guisubmenu
+>Araçlar</guisubmenu
+> <guimenuitem
+>Grafik Yerleşimi</guimenuitem
+></menuchoice
+> konumunda bulunabilir. Uygulanabilecek iki farklı yerleşim algoritması vardır: Kuvvet Tabanlı Yerleşim ve Işınsal Ağaç Yerleşimi. Bunlardan birini uygulamak için grafik yerleşimi aracında ilgili sekmeyi seçin, istediğiniz parametreleri belirleyin ve <guibutton
+>Tamam</guibutton
+> düğmesine basarak algoritmayı yürütün. Yerleşim algoritmalarının her birine özgü ayrıntılar sonraki bölümlerde verilmiştir. </para>
+
+    <sect2>
+        <title
+>Kuvvet Tabanlı Yerleşim</title>
+
+        <para
+>Kuvvet Tabanlı Yerleşim herhangi bir grafiğe uygulanabilir. Sezgisel olarak bu algoritma, her düğüme etkiyen kuvvetleri benzetir. Düğüm çiftleri arasında itme kuvvetleri, komşu düğüm çiftleri arasında ise çekme kuvvetleri vardır. Bu kuvvetlerin büyüklüğü, kullanıcı arayüzündeki ilgili sürgüler hareket ettirilerek belirtilebilir. </para>
+
+        <screenshot>
+          <screeninfo
+>&rocs; grafik yerleşimi aracının Kuvvet Tabanlı Yerleşim sekmesinin ekran görüntüsü.</screeninfo>
+          <mediaobject>
+            <imageobject
+><imagedata fileref="force-based-layout-ui-screenshot.png" format="PNG"/></imageobject>
+            <textobject
+><phrase
+>&rocs; grafik yerleşimi aracının Kuvvet Tabanlı Yerleşim sekmesinin ekran görüntüsü.</phrase
+></textobject>
+          </mediaobject>
+        </screenshot>
+
+        <para
+>Denetlenebilen başka bir parametre Alan Çarpanı’dır. Bu parametre, düğümlerin nasıl yayıldığını denetler. Yüksek Alan Çarpanı değerleriyle üretilen yerleşimlerde düğümler arasındaki uzaklıklar büyük olma eğilimindedir. </para>
+
+    <sect3>
+        <title
+>Işınsal Ağaç Yerleşimi</title>
+        <para
+>Işınsal Ağaç Yerleşimi yalnızca ağaçlara uygulanabilir. Bu yerleşim algoritmasını başka grafik türlerine uygulama girişimi bir hata iletisi üretir. Işınsal Ağaç Yerleşimi parametreleri, sağlanan kullanıcı arayüzüyle seçilebilir. </para>
+
+
+        <screenshot>
+          <screeninfo
+>&rocs; grafik yerleşimi aracının Işınsal Ağaç Yerleşimi sekmesinin ekran görüntüsü.</screeninfo>
+          <mediaobject>
+            <imageobject
+><imagedata fileref="radial-tree-layout-ui-screenshot.png" format="PNG"/></imageobject>
+            <textobject
+><phrase
+>&rocs; grafik yerleşimi aracının Işınsal Ağaç Yerleşimi sekmesinin ekran görüntüsü.</phrase
+></textobject>
+          </mediaobject>
+        </screenshot>
+
+        <para
+>Ağaç türü parametresi, serbest ağaç yerleşimi ile köklü ağaç yerleşimi arasında seçim yapar. Serbest ağaç yerleşiminde düğümler, aralarında belirgin bir sıradüzen olmadan serbestçe yerleştirilir. Köklü ağaç yerleşiminde kök düğüm en üste, alt ağaçlar onun altına yerleştirilir; bu, düğümler arasındaki sıradüzen hakkında fikir verir. </para>
+
+        <para
+>Merkez/kök parametresi, köklü ağaç yerleşiminde kök olarak veya serbest ağaç yerleşiminde merkez olarak hangi düğümün kullanılacağını tanımlar. Serbest ağaç yerleşiminin merkezi, algoritmanın yerleştirdiği ilk düğümdür. Diğer tüm düğümler, merkez düğümün çevresindeki çemberlere yerleştirilir. Merkez/kök, yerleşim algoritması tarafından kendiliğinden seçilebilir. </para>
+
+        <para
+>Düğüm ayrımı parametresi, düğümler arasındaki uzaklığı denetler. Bu parametrenin değerini artırmak düğümler arasındaki uzaklığı artırır. Benzer biçimde, değerini azaltmak düğümler arasındaki uzaklığı azaltır. </para>
+    </sect3>
+    </sect2>
+    </sect1>
+</chapter>
+
+<chapter id="credits">
+<title
+>Emeği Geçenler ve Lisans</title>
+
+<para
+>&rocs; </para>
+<para
+>Program telif hakkı:</para>
+<itemizedlist>
+	<listitem
+><para
+>Telif hakkı 2008 Ugo Sangiori (ugorox AT gmail.com)</para
+></listitem>
+	<listitem
+><para
+>Telif hakkı 2008–2012 Tomaz Canabrava (tcanabrava AT kde.org)</para
+></listitem>
+	<listitem
+><para
+>Telif hakkı 2008–2012 Wagner Reck (wagner.reck AT gmail.com)</para
+></listitem>
+	<listitem
+><para
+>Telif hakkı 2011–2015 Andreas Cord-Landwehr (cordlandwehr AT kde.org)</para
+></listitem>
+</itemizedlist>
+
+<para
+>Belgelendirme telif hakkı:</para>
+<itemizedlist>
+	<listitem
+><para
+>Belgelendirme telif hakkı 2009 &Anne-Marie.Mahfouf; &Anne-Marie.Mahfouf.mail;</para
+></listitem>
+	<listitem
+><para
+>Belgelendirme telif hakkı 2009 Tomaz Canabrava (tcanabrava AT kde.org)</para
+></listitem>
+	<listitem
+><para
+>Belgelendirme telif hakkı 2011–2015 Andreas Cord-Landwehr (cordlandwehr AT kde.org)</para
+></listitem>
+</itemizedlist>
+
+<para
+>Çeviri: Emir SARI <email
+>emir_sari@icloud.com</email
+></para
+> &underFDL; &underGPL; </chapter>
+
+&documentation.index;
+</book>
+<!--
+Local Variables:
+mode: sgml
+sgml-minimize-attributes: nil
+sgml-general-insert-case: lower
+sgml-indent-step:0
+sgml-indent-data:nil
+End:
+-->
