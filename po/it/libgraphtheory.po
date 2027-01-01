@@ -1009,7 +1009,7 @@ msgstr "Restituisce una lista di tutti i nodi."
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all nodes of specified type."
-msgstr "Restituisce una lista di di tutti i nodi del tipo specificato."
+msgstr "Restituisce una lista di tutti i nodi del tipo specificato."
 
 #: kernel/modules/document/document.xml:49
 #, kde-format
