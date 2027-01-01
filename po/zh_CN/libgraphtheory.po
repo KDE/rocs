@@ -69,7 +69,7 @@ msgstr "边"
 #: dialogs/edgetypeproperties.cpp:38 dialogs/nodetypeproperties.cpp:36
 #, kde-format
 msgid "Property names"
-msgstr ""
+msgstr "属性名称"
 
 #: dialogs/edgetypeproperties.cpp:43
 #, kde-format
@@ -80,7 +80,7 @@ msgstr "边类型属性"
 #: dialogs/edgetypeproperties.cpp:48 dialogs/nodetypeproperties.cpp:47
 #, kde-format
 msgid "Name:"
-msgstr ""
+msgstr "名称："
 
 #. i18n: ectx: property (text), widget (QLabel, labelId)
 #. i18n: ectx: property (text), widget (QLabel, labelIdentifier)
@@ -111,18 +111,18 @@ msgstr "双向"
 #: dialogs/edgetypeproperties.cpp:54
 #, kde-format
 msgid "Direction:"
-msgstr ""
+msgstr "方向："
 
 #: dialogs/edgetypeproperties.cpp:61 dialogs/nodetypeproperties.cpp:59
 #, kde-format
 msgid "Visibility:"
-msgstr ""
+msgstr "可见性："
 
 #: dialogs/edgetypeproperties.cpp:137
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The selected ID for this edge type."
-msgstr ""
+msgstr "此边类型的所选 ID。"
 
 #: dialogs/edgetypeproperties.cpp:141
 #, kde-format
@@ -130,7 +130,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "The selected ID is already used for another edge type, please select a "
 "different one."
-msgstr ""
+msgstr "所选 ID 已被另一个边类型使用，请选择其他 ID。"
 
 #: dialogs/nodeproperties.cpp:26
 #, kde-format
@@ -142,7 +142,7 @@ msgstr "节点属性"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The selected ID for this node."
-msgstr ""
+msgstr "此节点的所选 ID。"
 
 #: dialogs/nodeproperties.cpp:137
 #, kde-format
@@ -150,7 +150,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "The selected ID is already used for another node, please select a different "
 "one."
-msgstr ""
+msgstr "所选 ID 已被另一个节点使用，请选择其他 ID。"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, NodeProperties)
 #: dialogs/nodeproperties.ui:26
@@ -174,13 +174,13 @@ msgstr "节点"
 #, kde-format
 msgctxt "@title:window"
 msgid "Node Type Properties"
-msgstr ""
+msgstr "节点类型属性"
 
 #: dialogs/nodetypeproperties.cpp:133
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The selected ID for this node type."
-msgstr ""
+msgstr "此节点类型的所选 ID。"
 
 #: dialogs/nodetypeproperties.cpp:137
 #, kde-format
@@ -188,7 +188,7 @@ msgctxt "@info:tooltip"
 msgid ""
 "The selected ID is already used for another node type, please select a "
 "different one."
-msgstr ""
+msgstr "所选 ID 已被另一个节点类型使用，请选择其他 ID。"
 
 #: dialogs/propertieswidget.cpp:33
 #, kde-format
@@ -198,7 +198,7 @@ msgstr "添加属性"
 #: dialogs/propertydelegate.cpp:49
 #, kde-format
 msgid "Delete this property."
-msgstr ""
+msgstr "删除此属性。"
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:33
 #, kde-format
@@ -209,17 +209,17 @@ msgstr "赋值"
 #: editorplugins/assignvalues/assignvalueswidget.cpp:52
 #, kde-format
 msgid "All Data Types"
-msgstr ""
+msgstr "所有数据类型"
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:57
 #, kde-format
 msgid "All Edge Types"
-msgstr ""
+msgstr "所有边类型"
 
 #: editorplugins/assignvalues/assignvalueswidget.cpp:81
 #, kde-format
 msgid "Enter Property Name"
-msgstr ""
+msgstr "输入属性名称"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, AssignValuesWidget)
 #: editorplugins/assignvalues/assignvalueswidget.ui:32
@@ -231,37 +231,37 @@ msgstr "赋值"
 #: editorplugins/assignvalues/assignvalueswidget.ui:40
 #, kde-format
 msgid "Choose Properties"
-msgstr ""
+msgstr "选择属性"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonShowAdvanced)
 #: editorplugins/assignvalues/assignvalueswidget.ui:59
 #, kde-format
 msgid "Show advanced options."
-msgstr ""
+msgstr "显示高级选项。"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: editorplugins/assignvalues/assignvalueswidget.ui:74
 #, kde-format
 msgid "Assignment Method"
-msgstr ""
+msgstr "赋值方法"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:81
 #, kde-format
 msgid "Enumerate Items"
-msgstr ""
+msgstr "枚举项目"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:86
 #, kde-format
 msgid "Enumerate Alpha"
-msgstr ""
+msgstr "枚举字母"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:91
 #, kde-format
 msgid "Enumerate Alpha-Numeric"
-msgstr ""
+msgstr "枚举字母数字"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:96
@@ -273,25 +273,25 @@ msgstr "赋随机整数"
 #: editorplugins/assignvalues/assignvalueswidget.ui:101
 #, kde-format
 msgid "Assign Random Reals"
-msgstr ""
+msgstr "分配随机实数"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBoxMethod)
 #: editorplugins/assignvalues/assignvalueswidget.ui:106
 #, kde-format
 msgid "Assign Constant Value"
-msgstr ""
+msgstr "分配常量值"
 
 #. i18n: ectx: property (text), widget (QLabel, IDlabelStartValue)
 #: editorplugins/assignvalues/assignvalueswidget.ui:132
 #, kde-format
 msgid "Start ID:"
-msgstr ""
+msgstr "起始 ID："
 
 #. i18n: ectx: property (text), widget (QLabel, LabelInitialString)
 #: editorplugins/assignvalues/assignvalueswidget.ui:167
 #, kde-format
 msgid "Initial string"
-msgstr ""
+msgstr "初始字符串"
 
 #. i18n: ectx: property (text), widget (QLineEdit, LineEditInitialString)
 #: editorplugins/assignvalues/assignvalueswidget.ui:174
@@ -347,7 +347,7 @@ msgstr "常量"
 #: editorplugins/assignvalues/assignvalueswidget.ui:400
 #, kde-format
 msgid "Overwrite existing values"
-msgstr ""
+msgstr "覆盖现有值"
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomNodes)
 #. i18n: ectx: property (text), widget (QLabel, label_randomTreeNodes)
@@ -363,7 +363,7 @@ msgstr "节点："
 #: editorplugins/assignvalues/assignvalueswidget.ui:447
 #, kde-format
 msgid "Property name:"
-msgstr ""
+msgstr "属性名称："
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomEdges)
 #. i18n: ectx: property (text), widget (QLabel, labelConnection)
@@ -377,13 +377,13 @@ msgstr "边："
 #: editorplugins/assignvalues/assignvalueswidget.ui:482
 #, kde-format
 msgid "Assign values to selected edges."
-msgstr ""
+msgstr "为选中的边分配值。"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, applyToNodes)
 #: editorplugins/assignvalues/assignvalueswidget.ui:509
 #, kde-format
 msgid "Assign values to selected nodes."
-msgstr ""
+msgstr "为选中的节点分配值。"
 
 #: editorplugins/generategraph/generategraphwidget.cpp:79
 #, kde-format
@@ -396,17 +396,17 @@ msgstr "生成图"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "%1 (ID %2)"
-msgstr ""
+msgstr "%1（ID %2）"
 
 #: editorplugins/generategraph/generategraphwidget.cpp:529
 #, kde-format
 msgid "Incorrect Edge Direction"
-msgstr ""
+msgstr "边方向不正确"
 
 #: editorplugins/generategraph/generategraphwidget.cpp:529
 #, kde-format
 msgid "Edges in a Directed Acyclical Graph must be directional."
-msgstr ""
+msgstr "有向无环图中的边必须具有方向性。"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, GenerateGraphWidget)
 #: editorplugins/generategraph/generategraphwidget.ui:14
@@ -418,7 +418,7 @@ msgstr "生成图"
 #: editorplugins/generategraph/generategraphwidget.ui:22
 #, kde-format
 msgid "Select the graph generator."
-msgstr ""
+msgstr "选择图生成器。"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:26
@@ -448,25 +448,25 @@ msgstr "随机图"
 #: editorplugins/generategraph/generategraphwidget.ui:46
 #, kde-format
 msgid "Erdös-Renyi Graph"
-msgstr ""
+msgstr "Erdös-Renyi 图"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:51
 #, kde-format
 msgid "Random Tree Graph"
-msgstr ""
+msgstr "随机树图"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:56
 #, kde-format
 msgid "Random Dag Graph"
-msgstr ""
+msgstr "随机 DAG 图"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:61
 #, kde-format
 msgid "Path Graph"
-msgstr ""
+msgstr "路径图"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, comboGraphGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:66
@@ -478,19 +478,19 @@ msgstr "完全图"
 #: editorplugins/generategraph/generategraphwidget.ui:71
 #, kde-format
 msgid "Complete Bipartite"
-msgstr ""
+msgstr "完全二分图"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonShowAdvanced)
 #: editorplugins/generategraph/generategraphwidget.ui:91
 #, kde-format
 msgid "Show advanced settings."
-msgstr ""
+msgstr "显示高级设置。"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, identifier)
 #: editorplugins/generategraph/generategraphwidget.ui:106
 #, kde-format
 msgid "Set the unique identifier of the generated graph."
-msgstr ""
+msgstr "设置生成图的唯一标识符。"
 
 #. i18n: ectx: property (text), widget (QLineEdit, identifier)
 #: editorplugins/generategraph/generategraphwidget.ui:109
@@ -502,19 +502,19 @@ msgstr "图像"
 #: editorplugins/generategraph/generategraphwidget.ui:116
 #, kde-format
 msgid "The node type to create the nodes of the graph with"
-msgstr ""
+msgstr "用于创建图节点的节点类型"
 
 #. i18n: ectx: property (text), widget (QLabel, labelNodeType)
 #: editorplugins/generategraph/generategraphwidget.ui:119
 #, kde-format
 msgid "Node type:"
-msgstr ""
+msgstr "节点类型："
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelIdentifier)
 #: editorplugins/generategraph/generategraphwidget.ui:126
 #, kde-format
 msgid "The identifier of the created graph (used for scripting)"
-msgstr ""
+msgstr "所创建图的标识符（用于脚本编写）"
 
 #. i18n: ectx: property (text), widget (QLabel, label_columns)
 #: editorplugins/generategraph/generategraphwidget.ui:148
@@ -550,25 +550,25 @@ msgstr "节点数："
 #: editorplugins/generategraph/generategraphwidget.ui:332
 #, kde-format
 msgid "Allow self-edges:"
-msgstr ""
+msgstr "允许自环："
 
 #. i18n: ectx: property (text), widget (QLabel, label_randomGeneratorSeed)
 #: editorplugins/generategraph/generategraphwidget.ui:293
 #, kde-format
 msgid "Generator seed:"
-msgstr ""
+msgstr "生成器种子："
 
 #. i18n: ectx: property (text), widget (QLabel, label_GNPNodes)
 #: editorplugins/generategraph/generategraphwidget.ui:325
 #, kde-format
 msgid "Nodes (n):"
-msgstr ""
+msgstr "节点 (n)："
 
 #. i18n: ectx: property (text), widget (QLabel, label_GNPEdgeProbability)
 #: editorplugins/generategraph/generategraphwidget.ui:349
 #, kde-format
 msgid "Edge Probability (p):"
-msgstr ""
+msgstr "边概率 (p)："
 
 #. i18n: ectx: property (text), widget (QLabel, label_GNPGeneratorSeed)
 #. i18n: ectx: property (text), widget (QLabel, label_randomTreeGeneratorSeed)
@@ -582,127 +582,127 @@ msgstr "生成器种子："
 #: editorplugins/generategraph/generategraphwidget.ui:446
 #, kde-format
 msgid "Number of Nodes"
-msgstr ""
+msgstr "节点数量"
 
 #. i18n: ectx: property (text), widget (QLabel, label_edgeProbability)
 #: editorplugins/generategraph/generategraphwidget.ui:463
 #, kde-format
 msgid "Edge Probability"
-msgstr ""
+msgstr "边概率"
 
 #. i18n: ectx: property (text), widget (QLabel, label_completeBipartiteNodesLeft)
 #: editorplugins/generategraph/generategraphwidget.ui:549
 #, kde-format
 msgid "Left Set Nodes:"
-msgstr ""
+msgstr "左侧集合节点："
 
 #. i18n: ectx: property (text), widget (QLabel, label_completeBipartiteNodesRight)
 #: editorplugins/generategraph/generategraphwidget.ui:563
 #, kde-format
 msgid "Right Set Nodes:"
-msgstr ""
+msgstr "右侧集合节点："
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, edgeTypeSelector)
 #: editorplugins/generategraph/generategraphwidget.ui:590
 #, kde-format
 msgid "Select the edge type for connections of the generated graph."
-msgstr ""
+msgstr "选择生成图连接所使用的边类型。"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, labelEdgeType)
 #: editorplugins/generategraph/generategraphwidget.ui:604
 #, kde-format
 msgid "The edge type to create the edges of the graph with"
-msgstr ""
+msgstr "用于创建图边的边类型"
 
 #. i18n: ectx: property (text), widget (QLabel, labelEdgeType)
 #: editorplugins/generategraph/generategraphwidget.ui:607
 #, kde-format
 msgid "Edge type:"
-msgstr ""
+msgstr "边类型："
 
 #. i18n: ectx: property (text), widget (QLabel, labelGenerator)
 #: editorplugins/generategraph/generategraphwidget.ui:614
 #, kde-format
 msgid "Graph generator:"
-msgstr ""
+msgstr "图生成器："
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, nodeTypeSelector)
 #: editorplugins/generategraph/generategraphwidget.ui:621
 #, kde-format
 msgid "Select the node type for node elements of the generated graph."
-msgstr ""
+msgstr "选择生成图节点元素所使用的节点类型。"
 
 #: editorplugins/graphlayout/graphlayoutwidget.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Graph Layout"
-msgstr ""
+msgstr "图布局"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, GraphLayoutWidget)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:20
 #, kde-format
 msgid "Graph Layout"
-msgstr ""
+msgstr "图布局"
 
 #. i18n: ectx: attribute (title), widget (QWidget, forceBasedLayoutTab)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:36
 #, kde-format
 msgid "Force Based Layout"
-msgstr ""
+msgstr "基于力的布局"
 
 #. i18n: ectx: property (text), widget (QLabel, areaFactorLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:57
 #, kde-format
 msgid "Area factor:"
-msgstr ""
+msgstr "面积因子："
 
 #. i18n: ectx: property (text), widget (QLabel, repellingForceLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:77
 #, kde-format
 msgid "Repelling force:"
-msgstr ""
+msgstr "排斥力："
 
 #. i18n: ectx: property (text), widget (QLabel, attractionForceLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:97
 #, kde-format
 msgid "Attraction force:"
-msgstr ""
+msgstr "吸引力："
 
 #. i18n: ectx: attribute (title), widget (QWidget, radialTreeLayoutTab)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:119
 #, kde-format
 msgid "Radial Tree Layout"
-msgstr ""
+msgstr "径向树布局"
 
 #. i18n: ectx: property (text), widget (QLabel, rootLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:134
 #, kde-format
 msgid "Center/Root:"
-msgstr ""
+msgstr "中心/根："
 
 #. i18n: ectx: property (text), widget (QLabel, nodeSeparationLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:144
 #, kde-format
 msgid "Node separation:"
-msgstr ""
+msgstr "节点间距："
 
 #. i18n: ectx: property (text), widget (QLabel, treeTypeLabel)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:158
 #, kde-format
 msgid "Tree type:"
-msgstr ""
+msgstr "树类型："
 
 #. i18n: ectx: property (text), widget (QRadioButton, freeTreeRadioButton)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:165
 #, kde-format
 msgid "Free tree"
-msgstr ""
+msgstr "自由树"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rootedTreeRadioButton)
 #: editorplugins/graphlayout/graphlayoutwidget.ui:175
 #, kde-format
 msgid "Rooted tree"
-msgstr ""
+msgstr "有根树"
 
 #: editorplugins/transformedges/transformedgeswidget.cpp:23
 #, kde-format
@@ -722,25 +722,25 @@ msgstr "转换边"
 msgid ""
 "This option connects all nodes of the given graph. The new edges do not have "
 "any preset weights."
-msgstr ""
+msgstr "此选项将连接给定图的所有节点。新边没有任何预设权重。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonMakeComplete)
 #: editorplugins/transformedges/transformedgeswidget.ui:25
 #, kde-format
 msgid "Complete graph"
-msgstr ""
+msgstr "完全图"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonEraseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:35
 #, kde-format
 msgid "This option removes all edges from the given graph."
-msgstr ""
+msgstr "此选项将从给定图中移除所有边。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:38
 #, kde-format
 msgid "Remove all edges"
-msgstr ""
+msgstr "移除所有边"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonReverseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:45
@@ -748,13 +748,13 @@ msgstr ""
 msgid ""
 "This option reverses all edges of a directed graph. Note that this does not "
 "apply to undirected graphs."
-msgstr ""
+msgstr "此选项将反转有向图的所有边。注意，这不适用于无向图。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonReverseEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:48
 #, kde-format
 msgid "Reverse all edges"
-msgstr ""
+msgstr "反转所有边"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, radioButtonMakeSpanningtree)
 #: editorplugins/transformedges/transformedgeswidget.ui:59
@@ -789,18 +789,18 @@ msgstr ""
 #: editorplugins/transformedges/transformedgeswidget.ui:62
 #, kde-format
 msgid "Spanning tree transformation"
-msgstr ""
+msgstr "生成树转换"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioButtonEraseSelfEdges)
 #: editorplugins/transformedges/transformedgeswidget.ui:69
 #, kde-format
 msgid "Remove all self edges"
-msgstr ""
+msgstr "移除所有自环"
 
 #: fileformats/dot/dotfileformat.cpp:41
 #, kde-format
 msgid "Graphviz Format (%1)"
-msgstr ""
+msgstr "Graphviz 格式 (%1)"
 
 #: fileformats/dot/dotfileformat.cpp:51 fileformats/gml/gmlfileformat.cpp:52
 #: fileformats/rocs1/rocs1fileformat.cpp:53
@@ -823,12 +823,12 @@ msgstr "无法打开文件 %1 以供写入文档。错误：%2"
 #: fileformats/gml/gmlfileformat.cpp:42
 #, kde-format
 msgid "Graph Markup Language Format (%1)"
-msgstr ""
+msgstr "图标记语言格式 (%1)"
 
 #: fileformats/rocs1/rocs1fileformat.cpp:34
 #, kde-format
 msgid "Rocs 1 Graph File Format (%1)"
-msgstr ""
+msgstr "Rocs 1 图文件格式 (%1)"
 
 #: fileformats/rocs1/rocs1fileformat.cpp:253
 #: fileformats/rocs2/rocs2fileformat.cpp:202
@@ -845,17 +845,17 @@ msgstr "写数据意外中止。错误：%1。"
 #: fileformats/rocs2/rocs2fileformat.cpp:31
 #, kde-format
 msgid "Rocs Graph Format (%1)"
-msgstr ""
+msgstr "Rocs 图格式 (%1)"
 
 #: fileformats/rocs2/rocs2fileformat.cpp:303
 #, kde-format
 msgid "Error on serializing file format to file."
-msgstr ""
+msgstr "将文件格式序列化为文件时出错。"
 
 #: fileformats/tgf/tgffileformat.cpp:29
 #, kde-format
 msgid "Trivial Graph Format (%1)"
-msgstr ""
+msgstr "简单图格式 (%1)"
 
 #: fileformats/tgf/tgffileformat.cpp:64
 #, kde-format
@@ -865,35 +865,35 @@ msgstr "无法解析文件。%1 的文件描述符已被其他进程使用。"
 #: fileformats/tgf/tgffileformat.cpp:76
 #, kde-format
 msgid "Could not parse file. Edge from \"%1\" to \"%2\" uses undefined nodes."
-msgstr ""
+msgstr "无法解析文件。从“%1”到“%2”的边使用了未定义的节点。"
 
 #: fileformats/tikz/tikzfileformat.cpp:30
 #, kde-format
 msgid "TikZ (PGF) Format (%1)"
-msgstr ""
+msgstr "TikZ (PGF) 格式 (%1)"
 
 #: graphdocument.cpp:129
 #, kde-format
 msgid "Default"
-msgstr ""
+msgstr "默认"
 
 #: graphdocument.cpp:315
 #, kde-format
 msgctxt "@title:tab initial title for graph document"
 msgid "New Graph"
-msgstr ""
+msgstr "新建图"
 
 #: kernel/documentwrapper.cpp:89
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: no node with ID %2 registered"
-msgstr ""
+msgstr "%1：没有注册 ID 为 %2 的节点"
 
 #: kernel/documentwrapper.cpp:116 kernel/nodewrapper.cpp:109
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: node type ID %2 not registered"
-msgstr ""
+msgstr "%1：未注册节点类型 ID %2"
 
 #: kernel/documentwrapper.cpp:151 kernel/edgewrapper.cpp:87
 #: kernel/nodewrapper.cpp:138 kernel/nodewrapper.cpp:172
@@ -902,31 +902,31 @@ msgstr ""
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: edge type ID %2 not registered"
-msgstr ""
+msgstr "%1：未注册边类型 ID %2"
 
 #: kernel/documentwrapper.cpp:175
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"from\" is not a valid node object"
-msgstr ""
+msgstr "%1：“from”不是有效的节点对象"
 
 #: kernel/documentwrapper.cpp:180
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"to\" is not a valid node object"
-msgstr ""
+msgstr "%1：“to”不是有效的节点对象"
 
 #: kernel/documentwrapper.cpp:191
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"obj\" is not called on an object"
-msgstr ""
+msgstr "%1：“obj”不是在一个对象上调用的"
 
 #: kernel/documentwrapper.cpp:210
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1: \"obj\" is neither a valid node or edge object"
-msgstr ""
+msgstr "%1：“obj”既不是有效的节点对象，也不是有效的边对象"
 
 #: kernel/modules/console/console.xml:7
 #, kde-format
@@ -934,25 +934,25 @@ msgctxt "Scripting API"
 msgid ""
 "The global Console object allows you to print messages of different "
 "importance to a log."
-msgstr ""
+msgstr "全局 Console 对象允许您将不同重要程度的消息打印到日志中。"
 
 #: kernel/modules/console/console.xml:17
 #, kde-format
 msgctxt "Scripting API"
 msgid "Print the given message of normal severity."
-msgstr ""
+msgstr "打印给定的普通严重性消息。"
 
 #: kernel/modules/console/console.xml:31
 #, kde-format
 msgctxt "Scripting API"
 msgid "Print the given debug message."
-msgstr ""
+msgstr "打印给定的调试消息。"
 
 #: kernel/modules/console/console.xml:45
 #, kde-format
 msgctxt "Scripting API"
 msgid "Print the given error message of high severity."
-msgstr ""
+msgstr "打印给定的高严重性错误消息。"
 
 #: kernel/modules/document/document.xml:9
 #, kde-format
@@ -961,48 +961,50 @@ msgid ""
 "\n"
 "The document object provides access to all elements.\n"
 msgstr ""
+"\n"
+"文档对象提供对所有元素的访问。\n"
 
 #: kernel/modules/document/document.xml:19
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return the node with specified ID."
-msgstr ""
+msgstr "返回具有指定 ID 的节点。"
 
 #: kernel/modules/document/document.xml:26
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of a node."
-msgstr ""
+msgstr "节点的标识符。"
 
 #: kernel/modules/document/document.xml:33
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all nodes."
-msgstr ""
+msgstr "返回所有节点的列表。"
 
 #: kernel/modules/document/document.xml:42
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all nodes of specified type."
-msgstr ""
+msgstr "返回指定类型的所有节点列表。"
 
 #: kernel/modules/document/document.xml:49
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of a node type."
-msgstr ""
+msgstr "节点类型的标识符。"
 
 #: kernel/modules/document/document.xml:56
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all edges."
-msgstr ""
+msgstr "返回所有边的列表。"
 
 #: kernel/modules/document/document.xml:65
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all edges of specified type."
-msgstr ""
+msgstr "返回指定类型的所有边列表。"
 
 #: kernel/modules/document/document.xml:72 kernel/modules/document/node.xml:72
 #: kernel/modules/document/node.xml:95 kernel/modules/document/node.xml:118
@@ -1011,67 +1013,67 @@ msgstr ""
 #, kde-format
 msgctxt "Scripting API"
 msgid "Identifier of an edge type."
-msgstr ""
+msgstr "边类型的标识符。"
 
 #: kernel/modules/document/document.xml:79
 #, kde-format
 msgctxt "Scripting API"
 msgid "Create node at position (x,y)."
-msgstr ""
+msgstr "在位置 (x,y) 创建节点。"
 
 #: kernel/modules/document/document.xml:86
 #, kde-format
 msgctxt "Scripting API"
 msgid "X-coordinate of the node."
-msgstr ""
+msgstr "节点的 X 坐标。"
 
 #: kernel/modules/document/document.xml:91
 #, kde-format
 msgctxt "Scripting API"
 msgid "Y-coordinate of the node."
-msgstr ""
+msgstr "节点的 Y 坐标。"
 
 #: kernel/modules/document/document.xml:98
 #, kde-format
 msgctxt "Scripting API"
 msgid "Create edge between the given nodes of default edge type."
-msgstr ""
+msgstr "在给定节点之间创建默认类型的边。"
 
 #: kernel/modules/document/document.xml:105
 #, kde-format
 msgctxt "Scripting API"
 msgid "Start node of the edge."
-msgstr ""
+msgstr "边的起始节点。"
 
 #: kernel/modules/document/document.xml:110
 #, kde-format
 msgctxt "Scripting API"
 msgid "Target node of the edge."
-msgstr ""
+msgstr "边的目标节点。"
 
 #: kernel/modules/document/document.xml:117
 #, kde-format
 msgctxt "Scripting API"
 msgid "Delete the given node."
-msgstr ""
+msgstr "删除给定的节点。"
 
 #: kernel/modules/document/document.xml:124
 #, kde-format
 msgctxt "Scripting API"
 msgid "The node to be deleted."
-msgstr ""
+msgstr "要删除的节点。"
 
 #: kernel/modules/document/document.xml:131
 #, kde-format
 msgctxt "Scripting API"
 msgid "Delete the given edge."
-msgstr ""
+msgstr "删除给定的边。"
 
 #: kernel/modules/document/document.xml:138
 #, kde-format
 msgctxt "Scripting API"
 msgid "The edge to be deleted."
-msgstr ""
+msgstr "要删除的边。"
 
 #: kernel/modules/document/edge.xml:9
 #, kde-format
@@ -1081,6 +1083,8 @@ msgid ""
 "An edge is the connection of two nodes. Edges can be either directed or "
 "undirected, depending on their type.\n"
 msgstr ""
+"\n"
+"边是两个节点之间的连接。根据其类型的不同，边可以是有向的，也可以是无向的。\n"
 
 #: kernel/modules/document/edge.xml:17
 #, kde-format
@@ -1088,25 +1092,25 @@ msgctxt "Scripting API"
 msgid ""
 "Read and set the identifier of the edge's type. If setting, the edge type "
 "identifier must exist."
-msgstr ""
+msgstr "读取并设置边类型的标识符。如果进行设置，该边类型标识符必须存在。"
 
 #: kernel/modules/document/edge.xml:26
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return the origin node of the edge."
-msgstr ""
+msgstr "返回边的起始节点。"
 
 #: kernel/modules/document/edge.xml:35
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return the target node of the edge."
-msgstr ""
+msgstr "返回边的目标节点。"
 
 #: kernel/modules/document/edge.xml:44
 #, kde-format
 msgctxt "Scripting API"
 msgid "Returns true if the edge's type is directed, otherwise false."
-msgstr ""
+msgstr "如果边的类型是有向的，则返回 true，否则返回 false。"
 
 #: kernel/modules/document/node.xml:11
 #, kde-format
@@ -1119,24 +1123,29 @@ msgid ""
 "Note that dynamic properties are only available after script execution, if "
 "they are registered for the node's type.\n"
 msgstr ""
+"\n"
+"节点是图的数据元素。\n"
+"它可以具有任意的动态属性，这些属性可以在编辑器中设置，或者在运行时直接分"
+"配。\n"
+"请注意，动态属性只有在为该节点类型注册后，才会在脚本执行后可用。\n"
 
 #: kernel/modules/document/node.xml:19
 #, kde-format
 msgctxt "Scripting API"
 msgid "Read and set the unique identifier of this node."
-msgstr ""
+msgstr "读取并设置此节点的唯一标识符。"
 
 #: kernel/modules/document/node.xml:26
 #, kde-format
 msgctxt "Scripting API"
 msgid "Read and set the x-coordinate of the node."
-msgstr ""
+msgstr "读取并设置节点的 X 坐标。"
 
 #: kernel/modules/document/node.xml:33
 #, kde-format
 msgctxt "Scripting API"
 msgid "Read and set the y-coordinate of the node."
-msgstr ""
+msgstr "读取并设置节点的 Y 坐标。"
 
 #: kernel/modules/document/node.xml:40
 #, kde-format
@@ -1144,7 +1153,7 @@ msgctxt "Scripting API"
 msgid ""
 "Read and set the color string of this node in hex values (e.g., \"#ff0000\" "
 "for red)."
-msgstr ""
+msgstr "以十六进制值读取并设置此节点的颜色字符串（例如，“#ff0000”表示红色）。"
 
 #: kernel/modules/document/node.xml:47
 #, kde-format
@@ -1152,13 +1161,13 @@ msgctxt "Scripting API"
 msgid ""
 "Read and set the identifier of the node's type. If setting, the node type "
 "identifier must exist."
-msgstr ""
+msgstr "读取并设置节点类型的标识符。如果进行设置，该节点类型标识符必须存在。"
 
 #: kernel/modules/document/node.xml:56
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all edges (incoming and outgoing) of this node."
-msgstr ""
+msgstr "返回此节点的所有边（入边和出边）的列表。"
 
 #: kernel/modules/document/node.xml:65
 #, kde-format
@@ -1166,31 +1175,31 @@ msgctxt "Scripting API"
 msgid ""
 "Return a list of all edges (incoming and outgoing) of this node of a "
 "specified type."
-msgstr ""
+msgstr "返回此节点指定类型的所有边（入边和出边）的列表。"
 
 #: kernel/modules/document/node.xml:79
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of incoming edges of this node."
-msgstr ""
+msgstr "返回此节点的入边列表。"
 
 #: kernel/modules/document/node.xml:88
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all incoming edges of this node of a specified type."
-msgstr ""
+msgstr "返回此节点指定类型的所有入边列表。"
 
 #: kernel/modules/document/node.xml:102
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all outgoing edges of this node."
-msgstr ""
+msgstr "返回此节点的所有出边列表。"
 
 #: kernel/modules/document/node.xml:111
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list of all outgoing edges of this node of a specified type."
-msgstr ""
+msgstr "返回此节点指定类型的所有出边列表。"
 
 #: kernel/modules/document/node.xml:125
 #, kde-format
@@ -1198,7 +1207,7 @@ msgctxt "Scripting API"
 msgid ""
 "Return list all nodes connected to this node. This method respects if edges "
 "are directed."
-msgstr ""
+msgstr "返回连接到此节点的所有节点的列表。此方法会考虑边是否具有方向性。"
 
 #: kernel/modules/document/node.xml:134
 #, kde-format
@@ -1207,12 +1216,14 @@ msgid ""
 "Return list all nodes connected to this node via an edge of specified type. "
 "This method respects if edges are directed."
 msgstr ""
+"返回通过指定类型的边连接到此节点的所有节点的列表。此方法会考虑边是否具有方向"
+"性。"
 
 #: kernel/modules/document/node.xml:148
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return a list all nodes connected to this node by an incoming edge."
-msgstr ""
+msgstr "返回通过入边连接到此节点的所有节点的列表。"
 
 #: kernel/modules/document/node.xml:157
 #, kde-format
@@ -1220,13 +1231,13 @@ msgctxt "Scripting API"
 msgid ""
 "Return a list all nodes connected to this node by an incoming edge of "
 "specified type."
-msgstr ""
+msgstr "返回通过指定类型的入边连接到此节点的所有节点的列表。"
 
 #: kernel/modules/document/node.xml:171
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return list all nodes connected to this node by an outgoing edge."
-msgstr ""
+msgstr "返回通过出边连接到此节点的所有节点的列表。"
 
 #: kernel/modules/document/node.xml:180
 #, kde-format
@@ -1234,55 +1245,55 @@ msgctxt "Scripting API"
 msgid ""
 "Return list all nodes connected to this node by an outgoing edge of "
 "specified type."
-msgstr ""
+msgstr "返回通过指定类型的出边连接到此节点的所有节点的列表。"
 
 #: kernel/modules/document/node.xml:194
 #, kde-format
 msgctxt "Scripting API"
 msgid "Return list of distances to specified targets in same order."
-msgstr ""
+msgstr "返回到指定目标的距离列表，顺序与给定顺序相同。"
 
 #: kernel/modules/document/node.xml:201
 #, kde-format
 msgctxt "Scripting API"
 msgid "Name of edge property that holds the edge length."
-msgstr ""
+msgstr "保存边长度的边属性名称。"
 
 #: kernel/modules/document/node.xml:206
 #, kde-format
 msgctxt "Scripting API"
 msgid "List of nodes to that the distances shall be computed."
-msgstr ""
+msgstr "需要计算距离的节点列表。"
 
 #: org/kde/rocs/Scene.qml:58
 #, kde-format
 msgid "Select & Move"
-msgstr ""
+msgstr "选择与移动(&M)"
 
 #: org/kde/rocs/Scene.qml:60
 #, kde-format
 msgid "Select and move elements on the scene"
-msgstr ""
+msgstr "选择并移动场景中的元素"
 
 #: org/kde/rocs/Scene.qml:67
 #, kde-format
 msgid "Create Node"
-msgstr ""
+msgstr "创建节点"
 
 #: org/kde/rocs/Scene.qml:70
 #, kde-format
 msgid "Add a node to the scene"
-msgstr ""
+msgstr "向场景中添加一个节点"
 
 #: org/kde/rocs/Scene.qml:86
 #, kde-format
 msgid "Create Edge"
-msgstr ""
+msgstr "创建边"
 
 #: org/kde/rocs/Scene.qml:89
 #, kde-format
 msgid "Create an edge between two nodes"
-msgstr ""
+msgstr "在两个节点之间创建边"
 
 #: org/kde/rocs/Scene.qml:94
 #, kde-format
@@ -1292,4 +1303,4 @@ msgstr "删除元素"
 #: org/kde/rocs/Scene.qml:97
 #, kde-format
 msgid "Delete element from scene"
-msgstr ""
+msgstr "从场景中删除元素"

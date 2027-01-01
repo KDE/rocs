@@ -402,7 +402,7 @@ msgstr "保存工程"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Project..."
-msgstr ""
+msgstr "打开工程..."
 
 #: ui/mainwindow.cpp:269
 #, kde-format
@@ -414,7 +414,7 @@ msgstr "最近的工程"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save Project As..."
-msgstr ""
+msgstr "项目另存为..."
 
 #: ui/mainwindow.cpp:275
 #, kde-format
@@ -426,31 +426,31 @@ msgstr "新建图文档"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "New Script File..."
-msgstr ""
+msgstr "新建脚本文件..."
 
 #: ui/mainwindow.cpp:277
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Graph..."
-msgstr ""
+msgstr "导入图..."
 
 #: ui/mainwindow.cpp:278
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export Graph As..."
-msgstr ""
+msgstr "导出图为..."
 
 #: ui/mainwindow.cpp:279
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Script..."
-msgstr ""
+msgstr "导入脚本..."
 
 #: ui/mainwindow.cpp:280
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Export Script..."
-msgstr ""
+msgstr "导出脚本..."
 
 #: ui/mainwindow.cpp:319
 #, kde-format
@@ -553,7 +553,7 @@ msgstr "节点类型的唯一标识。"
 #: ui/scriptoutputwidget.ui:24
 #, kde-format
 msgid "Script output:"
-msgstr ""
+msgstr "脚本输出："
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, buttonDisableClear)
 #: ui/scriptoutputwidget.ui:37
