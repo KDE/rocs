@@ -56,7 +56,7 @@ Item {
         ToolButton {
             id: selectMoveToolButton
             text: i18n("Select & Move")
-            icon.source: "qrc:/icons/select"
+            icon.source: "qrc:/icons/select.svgz"
             ToolTip.text: i18n("Select and move elements on the scene")
             checkable: true
             checked: true
@@ -65,7 +65,7 @@ Item {
         ToolButton {
             id: addNodeToolButton
             text: i18n("Create Node")
-            icon.source: "qrc:/icons/node"
+            icon.source: "qrc:/icons/node.svgz"
             checkable: true
             ToolTip.text: i18n("Add a node to the scene")
             ButtonGroup.group: editToolButton
@@ -84,7 +84,7 @@ Item {
             }
 
             text: i18n("Create Edge")
-            icon.source: "qrc:/icons/edge"
+            icon.source: "qrc:/icons/edge.svgz"
             checkable: true
             ToolTip.text: i18n("Create an edge between two nodes")
             ButtonGroup.group: editToolButton
@@ -92,7 +92,7 @@ Item {
         ToolButton {
             id: deleteToolButton
             text: i18n("Delete Element")
-            icon.source: "qrc:/icons/delete"
+            icon.source: "qrc:/icons/delete.svgz"
             checkable: true
             ToolTip.text: i18n("Delete element from scene")
             ButtonGroup.group: editToolButton

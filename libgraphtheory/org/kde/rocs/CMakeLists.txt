@@ -7,6 +7,7 @@ qt6_add_qml_module(rocsgrapheditor_backing
     URI org.kde.rocs
     DEPENDENCIES
         QtQuick
+        QtQml.StateMachine
     SOURCES
         edgeitem.cpp
         edgeitem.h
